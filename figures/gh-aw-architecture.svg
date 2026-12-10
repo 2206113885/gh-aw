@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370.584pt" height="450pt" viewBox="0 0 370.584 450">
+<title>GH-AW execution architecture</title>
+<desc>Compiled job dependencies and conditional output processing, with the agent execution layers and platform records distinguished.</desc>
+<defs>
+<marker id="ink" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="#24313B"/></marker>
+<marker id="blue" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="#0072B2"/></marker>
+<marker id="orange" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="#D55E00"/></marker>
+<marker id="muted" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="#65717C"/></marker>
+</defs>
+<rect width="370.584" height="450" fill="white"/>
+<rect x="1" y="1" width="123" height="31" rx="2" fill="#EFF5F8" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-1" x="9" y="13" font-family="Arial" font-size="8.5" font-weight="bold" fill="#24313B" text-anchor="start">Markdown definition</text>
+<text id="label-2" x="9" y="25" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">frontmatter + task instructions</text>
+<text id="label-3" x="168" y="12" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="middle">gh-aw</text>
+<text id="label-4" x="168" y="23" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="middle">compiler</text>
+<polyline points="126,17 142,17" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<polyline points="194,17 210,17" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="212" y="1" width="157" height="31" rx="2" fill="#EFF5F8" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-5" x="220" y="13" font-family="Arial" font-size="8.5" font-weight="bold" fill="#24313B" text-anchor="start">Lock YAML (.lock.yml)</text>
+<text id="label-6" x="220" y="25" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">jobs, dependencies, conditions</text>
+<rect x="1" y="41" width="211" height="17" rx="2" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-7" x="9" y="52.5" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">Repository event / schedule / manual trigger</text>
+<polyline points="212,49.5 229,49.5" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-8" x="236" y="52.5" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">creates a Run</text>
+<polyline points="348,32 348,64" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#blue)" stroke-dasharray="3 2"/>
+<text id="label-9" x="342" y="41" font-family="Arial" font-size="7.1" font-weight="normal" fill="#0072B2" text-anchor="end">defines</text>
+<rect x="1" y="65" width="368" height="334" rx="2" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-10" x="9" y="78" font-family="Arial" font-size="8.5" font-weight="bold" fill="#24313B" text-anchor="start">Workflow Run · Attempt 1 or a later rerun</text>
+<rect x="15" y="94" width="130" height="35" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7" stroke-dasharray="3 2"/>
+<text id="label-11" x="23" y="107" font-family="Arial" font-size="8.6" font-weight="bold" fill="#24313B" text-anchor="start">Pre-activation</text>
+<text id="label-12" x="23" y="120" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">optional eligibility checks</text>
+<rect x="207" y="94" width="147" height="35" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-13" x="215" y="107" font-family="Arial" font-size="8.6" font-weight="bold" fill="#24313B" text-anchor="start">Activation</text>
+<text id="label-14" x="215" y="120" font-family="Arial" font-size="7.2" font-weight="normal" fill="#24313B" text-anchor="start">context, credentials, configuration</text>
+<polyline points="145,111 207,111" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-15" x="176" y="103" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="middle">activated</text>
+<polyline points="80,86 80,94" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<polyline points="80,86 280,86 280,94" fill="none" stroke="#D55E00" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#orange)"/>
+<rect x="157" y="80" width="47" height="13" rx="2" fill="#F7F9FA" stroke="#F7F9FA" stroke-width="0"/>
+<text id="label-16" x="180" y="91" font-family="Arial" font-size="7.1" font-weight="normal" fill="#D55E00" text-anchor="middle">if absent</text>
+<polyline points="280,129 280,143 125,143 125,146" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-17" x="16" y="140" font-family="Arial" font-size="7.1" font-weight="normal" fill="#65717C" text-anchor="start">Unmet conditions can skip dependent jobs.</text>
+<rect x="15" y="146" width="225" height="122" rx="2" fill="#EFF5F8" stroke="#0072B2" stroke-width="0.7"/>
+<text id="label-18" x="23" y="158" font-family="Arial" font-size="8.7" font-weight="bold" fill="#24313B" text-anchor="start">Agent Job</text>
+<text id="label-19" x="232" y="158" font-family="Arial" font-size="7.2" font-weight="normal" fill="#0072B2" text-anchor="end">restricted permissions</text>
+<rect x="25" y="165" width="205" height="16" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-20" x="127.5" y="176" font-family="Arial" font-size="7.7" font-weight="normal" fill="#24313B" text-anchor="middle">Preparation steps</text>
+<polyline points="127.5,181 127.5,187" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="25" y="187" width="205" height="49" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-21" x="33" y="198" font-family="Arial" font-size="7.7" font-weight="bold" fill="#24313B" text-anchor="start">Agent execution Step</text>
+<rect x="33" y="204" width="84" height="24" rx="2" fill="#EFF5F8" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-22" x="75" y="214" font-family="Arial" font-size="8.1" font-weight="bold" fill="#24313B" text-anchor="middle">Harness</text>
+<text id="label-23" x="75" y="224" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="middle">process control / retries</text>
+<polyline points="117,216 137,216" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="137" y="204" width="83" height="24" rx="2" fill="#EFF5F8" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-24" x="178.5" y="219" font-family="Arial" font-size="8.2" font-weight="bold" fill="#24313B" text-anchor="middle">Agent engine</text>
+<polyline points="127.5,236 127.5,242" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="25" y="242" width="205" height="18" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-25" x="127.5" y="254" font-family="Arial" font-size="7.6" font-weight="normal" fill="#24313B" text-anchor="middle">Collect output requests / patches</text>
+<text id="label-26" x="309" y="158" font-family="Arial" font-size="7.5" font-weight="bold" fill="#24313B" text-anchor="middle">Execution interfaces</text>
+<rect x="266" y="168" width="88" height="23" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-27" x="310" y="182.5" font-family="Arial" font-size="7.8" font-weight="normal" fill="#24313B" text-anchor="middle">Model service</text>
+<rect x="266" y="204" width="88" height="23" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-28" x="310" y="218.5" font-family="Arial" font-size="7.3" font-weight="normal" fill="#24313B" text-anchor="middle">MCP tools / services</text>
+<rect x="266" y="240" width="88" height="23" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-29" x="310" y="254.5" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="middle">Other allowed tools</text>
+<polyline points="220,210 250,210 250,179.5 266,179.5" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#blue)" marker-start="url(#blue)" stroke-dasharray="3 2"/>
+<polyline points="220,216 266,216" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#blue)" marker-start="url(#blue)" stroke-dasharray="3 2"/>
+<polyline points="220,222 250,222 250,251.5 266,251.5" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#blue)" marker-start="url(#blue)" stroke-dasharray="3 2"/>
+<polyline points="75,268 75,296" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-30" x="82" y="280" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="start">enabled + eligible</text>
+<polyline points="205,268 205,287 277,287 277,296" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-31" x="279" y="280" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="middle">Agent dependency</text>
+<rect x="15" y="296" width="130" height="44" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7" stroke-dasharray="3 2"/>
+<text id="label-32" x="23" y="310" font-family="Arial" font-size="8.6" font-weight="bold" fill="#24313B" text-anchor="start">Detection</text>
+<text id="label-33" x="23" y="322" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">output / patch analysis</text>
+<text id="label-34" x="23" y="333" font-family="Arial" font-size="7.2" font-weight="normal" fill="#65717C" text-anchor="start">when configured</text>
+<rect x="207" y="296" width="147" height="44" rx="2" fill="white" stroke="#D55E00" stroke-width="0.7"/>
+<text id="label-35" x="215" y="310" font-family="Arial" font-size="8.6" font-weight="bold" fill="#24313B" text-anchor="start">Safe Outputs</text>
+<text id="label-36" x="215" y="322" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">validate requests; apply changes</text>
+<text id="label-37" x="215" y="333" font-family="Arial" font-size="7.2" font-weight="normal" fill="#D55E00" text-anchor="start">separately scoped permissions</text>
+<polyline points="145,318 207,318" fill="none" stroke="#D55E00" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#orange)"/>
+<text id="label-38" x="176" y="303" font-family="Arial" font-size="7.1" font-weight="normal" fill="#D55E00" text-anchor="middle">additional</text>
+<text id="label-39" x="176" y="312" font-family="Arial" font-size="7.1" font-weight="normal" fill="#D55E00" text-anchor="middle">policy gate*</text>
+<text id="label-40" x="15" y="351" font-family="Arial" font-size="7.1" font-weight="normal" fill="#65717C" text-anchor="start">* Detection dependency and gate apply when configured.</text>
+<rect x="15" y="361" width="339" height="30" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-41" x="23" y="374" font-family="Arial" font-size="8.6" font-weight="bold" fill="#24313B" text-anchor="start">Conclusion Job</text>
+<text id="label-42" x="151" y="374" font-family="Arial" font-size="7.5" font-weight="normal" fill="#24313B" text-anchor="start">conditional summaries / reports</text>
+<text id="label-43" x="23" y="385" font-family="Arial" font-size="7.3" font-weight="normal" fill="#65717C" text-anchor="start">Reads: Activation, Agent, and configured Detection / output jobs</text>
+<rect x="1" y="409" width="368" height="24" rx="2" fill="#EFF5F8" stroke="#B9C4CC" stroke-width="0.7"/>
+<text id="label-44" x="9" y="419" font-family="Arial" font-size="8.1" font-weight="bold" fill="#24313B" text-anchor="start">GitHub Actions records</text>
+<text id="label-45" x="9" y="429" font-family="Arial" font-size="7.4" font-weight="normal" fill="#24313B" text-anchor="start">Step / Job / Run conclusions · distinct from process and operation results</text>
+<polyline points="360,399 360,409" fill="none" stroke="#65717C" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#muted)" stroke-dasharray="2 2"/>
+<text id="label-46" x="354" y="406" font-family="Arial" font-size="7.1" font-weight="normal" fill="#65717C" text-anchor="end">records execution</text>
+<polyline points="2,444 21,444" fill="none" stroke="#24313B" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#ink)"/>
+<text id="label-47" x="27" y="447" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="start">selected dependency</text>
+<polyline points="121,444 140,444" fill="none" stroke="#0072B2" stroke-width="0.8" stroke-linejoin="round" marker-end="url(#blue)" stroke-dasharray="3 2"/>
+<text id="label-48" x="146" y="447" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="start">calls / data / results</text>
+<rect x="247" y="439" width="15" height="9" rx="2" fill="white" stroke="#B9C4CC" stroke-width="0.7" stroke-dasharray="3 2"/>
+<text id="label-49" x="269" y="447" font-family="Arial" font-size="7.1" font-weight="normal" fill="#24313B" text-anchor="start">optional job</text>
+</svg>

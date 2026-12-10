@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="5.147in" height="4.013889in" viewBox="0 0 370.584 289"><title>Overview of the study design</title><desc>Frozen GH-AWTrace cohort, stratified sample, and nested cross-run evidence comparisons. The RQ1 S/F sequence is schematic. The RQ2 module uses a shortened log excerpt from Daily Test Improver; shared evidence is indicated only for the 28 nested ending cases.</desc><defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="#65717C"/></marker></defs>
+<rect x="0" y="0" width="370.584" height="289" rx="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="1" y="10.0" font-family="Arial" font-size="9" font-weight="700" fill="#24313B" text-anchor="start">I. Data source</text>
+<text x="99" y="10.0" font-family="Arial" font-size="9" font-weight="700" fill="#24313B" text-anchor="start">II. Cohort construction and sampling</text>
+<rect x="0" y="17" width="92" height="119" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="7" y="30" width="22" height="20" rx="0" fill="#EFF5F8" stroke="#24313B" stroke-width="0.6"/>
+<ellipse cx="18.0" cy="50" rx="11.0" ry="4" fill="#EFF5F8" stroke="#24313B" stroke-width=".7"/>
+<ellipse cx="18.0" cy="30" rx="11.0" ry="4" fill="#EFF5F8" stroke="#24313B" stroke-width=".7"/>
+<path d="M7,38 C11,43 25,43 29,38" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<path d="M7,46 C11,51 25,51 29,46" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<text x="35" y="34.0" font-family="Arial" font-size="8.2" font-weight="700" fill="#24313B" text-anchor="start">GH-AWTrace</text>
+<text x="35" y="46.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Fixed release</text>
+<text x="7" y="67.0" font-family="Arial" font-size="7.8" font-weight="700" fill="#24313B" text-anchor="start">5,051 repositories</text>
+<text x="7" y="79.0" font-family="Arial" font-size="7.8" font-weight="700" fill="#24313B" text-anchor="start">25,014 workflows</text>
+<text x="7" y="91.0" font-family="Arial" font-size="7.8" font-weight="700" fill="#24313B" text-anchor="start">4,112,526 runs</text>
+<path d="M7,107 V103 H17 L21,107 H35 V125 H7 Z" fill="#EFF5F8" stroke="#65717C" stroke-width="0.7"/>
+<path d="M47,103 H56 L62,109 V123 H47 Z" fill="#FFFFFF" stroke="#65717C" stroke-width="0.7"/>
+<path d="M56,103 V109 H62" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<path d="M51,115 L58,115" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M51,119 L58,119" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M51,123 L58,123" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M68,103 H77 L83,109 V123 H68 Z" fill="#FFFFFF" stroke="#65717C" stroke-width="0.7"/>
+<path d="M77,103 V109 H83" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<path d="M72,115 L79,115" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M72,119 L79,119" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M72,123 L79,123" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M36,115 L44,115" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<text x="21" y="133.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#24313B" text-anchor="middle">Repo</text>
+<text x="54" y="133.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#24313B" text-anchor="middle">YAML</text>
+<text x="76" y="133.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#24313B" text-anchor="middle">Log</text>
+<rect x="99" y="17" width="131" height="55" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="99" y="17" width="131" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="104" y="28.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">1  Construct decisive histories</text>
+<text x="105" y="43.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#24313B" text-anchor="start">90-day window → decisive outcomes</text>
+<text x="105" y="55.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">≥2 decisive runs per workflow</text>
+<text x="105" y="66.0" font-family="Arial" font-size="7.6" font-weight="700" fill="#24313B" text-anchor="start">6,414 workflows · 731,369 runs</text>
+<rect x="237" y="17" width="133" height="55" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="237" y="17" width="133" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="242" y="28.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">2  Identify and retain streaks</text>
+<text x="243" y="42.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Maximal blocks of ≥2 failed runs</text>
+<text x="243" y="54.0" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">13,085 streaks</text>
+<text x="243" y="66.0" font-family="Arial" font-size="7.6" font-weight="400" fill="#24313B" text-anchor="start">≥2 failed-run logs: 7,682</text>
+<path d="M92,45 L98,45" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<path d="M230,45 L236,45" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<rect x="99" y="79" width="271" height="57" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="99" y="79" width="271" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="104" y="90.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">3  Balance repository and success-history contexts</text>
+<text x="105" y="107.0" font-family="Arial" font-size="7.6" font-weight="400" fill="#24313B" text-anchor="start">Fork status × window success history</text>
+<rect x="105" y="112" width="32" height="17" rx="1.5" fill="#FFFFFF" stroke="#B9C4CC" stroke-width="0.6"/>
+<text x="121" y="124.0" font-family="Arial" font-size="7.4" font-weight="700" fill="#24313B" text-anchor="middle">N-S  25</text>
+<rect x="141" y="112" width="32" height="17" rx="1.5" fill="#FFFFFF" stroke="#B9C4CC" stroke-width="0.6"/>
+<text x="157" y="124.0" font-family="Arial" font-size="7.4" font-weight="700" fill="#24313B" text-anchor="middle">F-S  25</text>
+<rect x="177" y="112" width="32" height="17" rx="1.5" fill="#FFFFFF" stroke="#B9C4CC" stroke-width="0.6"/>
+<text x="193" y="124.0" font-family="Arial" font-size="7.4" font-weight="700" fill="#24313B" text-anchor="middle">N-A  25</text>
+<rect x="213" y="112" width="32" height="17" rx="1.5" fill="#FFFFFF" stroke="#B9C4CC" stroke-width="0.6"/>
+<text x="229" y="124.0" font-family="Arial" font-size="7.4" font-weight="700" fill="#24313B" text-anchor="middle">F-A  25</text>
+<text x="256" y="108.0" font-family="Arial" font-size="7.5" font-weight="700" fill="#24313B" text-anchor="start">100 streaks / 99 repositories</text>
+<text x="256" y="121.0" font-family="Arial" font-size="7.5" font-weight="400" fill="#24313B" text-anchor="start">200 selected failure logs</text>
+<path d="M303,72 L303,78" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<text x="1" y="151.0" font-family="Arial" font-size="9" font-weight="700" fill="#24313B" text-anchor="start">III. Analysis</text>
+<path d="M160,72 V75 H95 V158" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<path d="M175,136 L175,158" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<text x="180" y="149.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#65717C" text-anchor="start">Sample</text>
+<text x="366" y="151.0" font-family="Arial" font-size="7.3" font-weight="400" fill="#24313B" text-anchor="end">RQ2–RQ3: independent coding → discussion</text>
+<rect x="0" y="159" width="105" height="119" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="0" y="159" width="105" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="5" y="170.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">RQ1  Persistence</text>
+<text x="6" y="187.0" font-family="Arial" font-size="7.5" font-weight="400" fill="#24313B" text-anchor="start">6,414 workflow histories</text>
+<rect x="6" y="194" width="15" height="15" rx="2" fill="#FFFFFF" stroke="#009E73" stroke-width="0.9"/>
+<text x="13.5" y="205.0" font-family="Arial" font-size="8" font-weight="700" fill="#009E73" text-anchor="middle">S</text>
+<rect x="25" y="194" width="15" height="15" rx="2" fill="#FFFFFF" stroke="#D55E00" stroke-width="0.9"/>
+<text x="32.5" y="205.0" font-family="Arial" font-size="8" font-weight="700" fill="#D55E00" text-anchor="middle">F</text>
+<rect x="44" y="194" width="15" height="15" rx="2" fill="#FFFFFF" stroke="#D55E00" stroke-width="0.9"/>
+<text x="51.5" y="205.0" font-family="Arial" font-size="8" font-weight="700" fill="#D55E00" text-anchor="middle">F</text>
+<rect x="63" y="194" width="15" height="15" rx="2" fill="#FFFFFF" stroke="#D55E00" stroke-width="0.9"/>
+<text x="70.5" y="205.0" font-family="Arial" font-size="8" font-weight="700" fill="#D55E00" text-anchor="middle">F</text>
+<rect x="82" y="194" width="15" height="15" rx="2" fill="#FFFFFF" stroke="#009E73" stroke-width="0.9"/>
+<text x="89.5" y="205.0" font-family="Arial" font-size="8" font-weight="700" fill="#009E73" text-anchor="middle">S</text>
+<path d="M25,213 V217 H78 V213" fill="none" stroke="#D55E00" stroke-width="0.8"/>
+<text x="52" y="229.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="middle">Failure streak</text>
+<text x="6" y="245.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Workflow prevalence</text>
+<text x="6" y="254.324" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Failed-run membership</text>
+<text x="6" y="263.648" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Length and observed span</text>
+<rect x="112" y="159" width="125" height="119" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="112" y="159" width="125" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="117" y="170.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">RQ2  Mechanism recurrence</text>
+<text x="118" y="187.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#24313B" text-anchor="start">Available failure logs</text>
+<path d="M125,194 H145 L151,200 V224 H125 Z" fill="#FFFFFF" stroke="#65717C" stroke-width="0.7"/>
+<path d="M145,194 V200 H151" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<path d="M129,206 L147,206" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M129,210 L147,210" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M129,214 L147,214" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M192,194 H212 L218,200 V224 H192 Z" fill="#FFFFFF" stroke="#65717C" stroke-width="0.7"/>
+<path d="M212,194 V200 H218" fill="none" stroke="#65717C" stroke-width="0.7"/>
+<path d="M196,206 L214,206" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M196,210 L214,210" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<path d="M196,214 L214,214" fill="none" stroke="#B9C4CC" stroke-width="0.6"/>
+<text x="138" y="234.0" font-family="Arial" font-size="7.5" font-weight="700" fill="#24313B" text-anchor="middle">Early F</text>
+<text x="205" y="234.0" font-family="Arial" font-size="7.5" font-weight="700" fill="#24313B" text-anchor="middle">Late F</text>
+<text x="138" y="210.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#24313B" text-anchor="middle">Error</text>
+<text x="205" y="210.0" font-family="Arial" font-size="7.1" font-weight="400" fill="#24313B" text-anchor="middle">Error</text>
+<path d="M155,209 L188,209" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<text x="118" y="247.0" font-family="Arial" font-size="7.2" font-weight="700" fill="#24313B" text-anchor="start">COPILOT_GITHUB_TOKEN</text>
+<text x="118" y="258.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#24313B" text-anchor="start">“None ... secrets are set”</text>
+<text x="118" y="270.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#24313B" text-anchor="start">Compare object and mechanism</text>
+<rect x="244" y="159" width="126" height="119" rx="1.5" fill="#F7F9FA" stroke="#B9C4CC" stroke-width="0.6"/>
+<rect x="244" y="159" width="126" height="17" rx="1.5" fill="#EFF5F8" stroke="none" stroke-width="0.6"/>
+<text x="249" y="170.8" font-family="Arial" font-size="8" font-weight="700" fill="#24313B" text-anchor="start">RQ3  Meaning of success</text>
+<text x="250" y="187.0" font-family="Arial" font-size="7.3" font-weight="400" fill="#24313B" text-anchor="start">28 of 100 RQ2 streaks · 56 runs</text>
+<text x="250" y="198.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#24313B" text-anchor="start">Next decisive run is success</text>
+<rect x="260" y="202" width="21" height="20" rx="2" fill="#FFFFFF" stroke="#D55E00" stroke-width="0.9"/>
+<text x="270.5" y="218.0" font-family="Arial" font-size="8" font-weight="700" fill="#D55E00" text-anchor="middle">F</text>
+<rect x="333" y="202" width="21" height="20" rx="2" fill="#FFFFFF" stroke="#009E73" stroke-width="0.9"/>
+<text x="343.5" y="218.0" font-family="Arial" font-size="8" font-weight="700" fill="#009E73" text-anchor="middle">S</text>
+<path d="M285,212 L329,212" fill="none" stroke="#65717C" stroke-width="0.7" marker-end="url(#arrow)"/>
+<text x="270" y="235.0" font-family="Arial" font-size="7.5" font-weight="700" fill="#24313B" text-anchor="middle">Last F</text>
+<text x="343" y="235.0" font-family="Arial" font-size="7.5" font-weight="700" fill="#24313B" text-anchor="middle">Next S</text>
+<path d="M219,209 H239 V212 H259" fill="none" stroke="#0072B2" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="250" y="249.0" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">Check original-operation retest;</text>
+<text x="250" y="258.324" font-family="Arial" font-size="7.4" font-weight="400" fill="#24313B" text-anchor="start">trace paths and error handling</text>
+<text x="250" y="270.0" font-family="Arial" font-size="7.2" font-weight="700" fill="#0072B2" text-anchor="start">← Shared last-failure evidence</text>
+<text x="2" y="285.0" font-family="Arial" font-size="7.2" font-weight="400" fill="#65717C" text-anchor="start">S/F = success/failure. RQ1 sequence schematic. RQ2 excerpt from Daily Test Improver.</text>
+</svg>

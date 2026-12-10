@@ -1,0 +1,35 @@
+{
+  "source_revision": "f50c109e3ebd832169f1035079943afe23c30dd7",
+  "frozen_rq2_rq3_sha256": {
+    "FROZEN_PROTOCOL.md": "a300e47256c95e462b2f5539bc3a2e1658eb400d7d7d3fead67f4d3010959609",
+    "screening_results.json": "e2ae7567c17df8c0fb79be23a32d3acb970e55adc1b9884ac74c1517bf2424de",
+    "RQ1_statistics.json": "55f0ce7be7bfd1dcc999dd90cfd9d2ff53283292720c88c671ba9886953aaec6",
+    "RQ1_segments.csv": "0f1f13e8e9f85a18b5d639553bbf38c25663cdabd5cd94ca15fd0647b5750319",
+    "RQ2_sample.csv": "563531ed29a7637daec7c4d69ae9863736222fb4b530c45f995fe8bee5d543c4",
+    "RQ2_case_evidence.csv": "e8d3ed2a30ba545266c08d5ecd4be7c58bbd21736c4ee9b303810236820497f5",
+    "RQ2_analysis_runs.csv": "c8ec30edfe1ff9618f19a7891b61e7a630d93207d1c4727cb1b343241428b5ed",
+    "RQ2_final_structured_labels.csv": "32297eff75f9e5a39b4d6ae4e113786d3d0abb28bd959ce05bde41bc232b95bb",
+    "RQ2_annotation_guideline_v2.md": "fd65ecae6f5e248276000a41c685eb0b46f4ecfb18b75c62455a6d72a228c42b",
+    "RQ2_final_taxonomy.md": "b83182767fb5759e51fab872eb072ccd9a9601b23482bcbd84037c8567490258",
+    "RQ3_final_structured_labels.csv": "48da3032b2fe88535dae175325f7cbf063824d30448de3c56dceb686f3341ecb",
+    "RQ3_recovery_taxonomy_final.md": "d67b16debeeb99bf4d7f59f3099fdbe011ae1b5d80b150cbf24c0eb8c03c29dc",
+    "RQ3_run_metadata.csv": "e379f8d7a9e7d610f656a76118dbadba2288943ce944bf2a8da978bb1c7a3a93"
+  },
+  "attempt_cache_sha256": {
+    "p03_attempt_api_results.jsonl": "aa6ef731769c89fe46b7d0926249b39739a0b66d9690e7c96e04276be5d5ae50",
+    "attempt_api_results.jsonl": "ff87415ff525f8cd3935c5dfe1382742b55eafebb1f5714519b71ca39a34c35b"
+  },
+  "attempt_cache_projection": "Expected earlier attempts only. First row by cache order, with an OK row replacing an earlier unsuccessful entry. SHA comparison uses the fixed release head and recorded attempt head.",
+  "agreement_sources": {
+    "A": {
+      "source_filename": "annotation_A.csv",
+      "sha256": "51df991415bc235de82c6a59fc435182eb4c2f7c8d35027ec71c3c5cdc8e9c2b"
+    },
+    "B": {
+      "source_filename": "annotation_B.csv",
+      "sha256": "eb335f8dbe341184f487ac157652f77bd2a420712bb3460cf3c8c40a5633b68d"
+    }
+  },
+  "agreement_provenance": "Numerical pre-adjudication labels from the two archived input tables, retained with anonymous coder IDs and original file hashes. The authors confirmed their review. File-level correspondence to the records of independent human judgments remains to be confirmed.",
+  "rq3_label_version": "RQ3-final-v1"
+}
