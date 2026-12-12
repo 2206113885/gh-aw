@@ -6,7 +6,7 @@ Select [CWF streaks](analysis-protocol.md) with at least two failures whose fina
 
 Compare the **earliest and latest logged failures** (`early` and `late`). Check `early_position` and `late_position` in [the streak table](../data/rq2_streaks.csv) against 1 and `length` to identify actual endpoint pairs. The relation describes only the selected pair.
 
-Two coders independently assessed both runs and then their relation. The 100 pairs include 12 pilot pairs. We compute Cohen’s κ from the [pre-adjudication labels](../data/rq2_agreement_inputs.csv) separately for primary stage (200 runs), exact unordered cause set (200 runs) and relation (100 pairs). The calculation preserves each coder’s original labels. The streak table distinguishes agreement from adjudication in `decision_source`.
+Two coders independently assessed both runs and then their relation. The 100 pairs include 12 pilot pairs. We compute Cohen’s κ from the [pre-adjudication labels](../data/rq2_agreement_inputs.csv) separately for primary stage (200 runs), exact unordered cause set (200 runs) and relation (100 pairs). Each original code has a distinct English label. For agreement, keep `NEW:run_policy_gate` and `NEW:workflow_admission_policy` separate. Only the adjudicated data use `NEW:workflow_policy_gate` for those observations. The streak table distinguishes agreement from adjudication in `decision_source`.
 
 ## Primary stage
 
@@ -53,15 +53,15 @@ Following the open coding approach of [Nourry et al.](https://doi.org/10.1145/36
 
 | Code | Operational definition |
 | --- | --- |
-| `NEW:模型服务限流` | The model service rejects a request under a rate or usage limit. |
-| `NEW:工作流推理预算耗尽` | The workflow harness stops inference or retries at a token or call ceiling. |
-| `NEW:运行产物契约不满足` | A required artifact is absent or violates a contract enforced by its consumer. |
-| `NEW:工作流策略门禁阻断` | A workflow policy or safety check explicitly blocks an operation. |
+| `NEW:model_service_rate_limit` | The model service rejects a request under a rate or usage limit. |
+| `NEW:workflow_inference_budget_exhausted` | The workflow harness stops inference or retries at a token or call ceiling. |
+| `NEW:artifact_contract_violation` | A required artifact is absent or violates a contract enforced by its consumer. |
+| `NEW:workflow_policy_gate` | A workflow policy or safety check explicitly blocks an operation. |
 
 ## Decision rules
 
 - Missing credentials default to W5. For credential failures, use W2 only if the workflow demonstrably references or passes credentials incorrectly. A missing executable alone cannot distinguish W2 from W4.
-- `CANDIDATE:仓库功能禁用` is a W2 subtype. Require explicit evidence that a disabled repository feature prevented the operation. An HTTP status alone cannot establish the cause.
+- `CANDIDATE:repository_feature_disabled` is a W2 subtype. Require explicit evidence that a disabled repository feature prevented the operation. An HTTP status alone cannot establish the cause.
 - For rate limits, identify which service or harness enforced the limit. For policy checks, distinguish a workflow restriction from a platform permission denial (W5).
 - Use `INSUFFICIENT` when the evidence cannot establish a cause. Record multiple causes only for independent failures. Split codes on semicolons. Count a code once per run and once per sampled streak if either selected run carries it.
 

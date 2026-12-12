@@ -6,9 +6,13 @@ The [ending table](../data/rq3_endings.csv) contains the 28 [RQ2 pairs](rq2-code
 
 Assess three questions separately.
 
-- **Did the main agent run?** `final_agent_execution` distinguishes successful execution, execution with a problem and no execution. A successful process exit alone cannot establish task completion. For example, an agent can exit normally after reporting a blocked task.
+- **Did the main agent run?** `final_agent_execution` distinguishes successful execution, execution with a problem and no execution. The main process can exit normally even when the task is blocked.
 - **What happened to the original operation?** `final_failure_path_exercised` records whether the path ran fully, partly, never or to an unknown extent. `final_failure_resolution` distinguishes `resolved_in_observed_run`, `persists`, `not_exercised` and `insufficient_evidence`.
 - **How did the streak end?** `final_ending_path_codes` records the modes below. Count each case once per applicable mode. Semicolon-separated modes can overlap, so their counts need not sum to 28.
+
+Read `final_process_exit_status` as the main process result. `exit_0` and `exit_1` record observed exit codes. `not_started` means the agent job was skipped. `unknown` means the log provides no process exit code. The task and outcome notes distinguish recorded errors from agent reports and unverified results.
+
+For cases with multiple affected operations, see `per_object_state` under the case ID in [the auxiliary records](../evidence/auxiliary_records.json). Each entry identifies the operation, whether it ran and the observed outcome.
 
 ## Ending modes
 

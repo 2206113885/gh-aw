@@ -39,6 +39,8 @@ The metadata download is approximately 1.53 GB. The pinned release contains fina
 
 ## Review the data and evidence
 
+The CSVs use English labels and concise English summaries. Each RQ2 code has a one-to-one translation, including distinct labels proposed before adjudication. The hashes in [provenance](data/provenance.json) identify the original study inputs, not the translated CSVs.
+
 | File | Unit and fields |
 | --- | --- |
 | `data/window_runs.parquet` | All 2,453,263 in-window rows. `repo_id` and exact `workflow_path` identify a workflow, and `run_id` identifies a run within that repository. `created_at` and `final_started_at` preserve UTC times. `conclusion`, `run_attempts`, `event`, `stars`, and `is_fork` are release fields. `final_log` marks a nonempty archive for the final Attempt. |

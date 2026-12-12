@@ -41,7 +41,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W4 | chroot 内 /usr/local/bin/copilot 的启动/存在性 | exercised=no | resolution=not_exercised"
+      "O1 | W4 | Availability and launch of /usr/local/bin/copilot inside the chroot | exercised=no | resolution=not_exercised"
     ]
   },
   "S002": {
@@ -88,7 +88,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 客户端经本地 Copilot provider 代理到 api.githubcopilot.com 的可见 gpt-5.6-sol 推理操作 | exercised=yes | resolution=resolved_in_observed_run，仅服务请求层面"
+      "O1 | W5 | gpt-5.6-sol inference request to api.githubcopilot.com via the local Copilot provider proxy (visible service request only) | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S006": {
@@ -133,7 +133,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W2 | claude-sonnet-4.6 在 agentic-workflows 集成中的可用性 | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Availability of claude-sonnet-4.6 in the agentic-workflows integration | exercised=no | resolution=not_exercised"
     ]
   },
   "S010": {
@@ -178,7 +178,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W2 | 主 Agent AWF 实例中 MiniMax-M3 的 AI credits 计价检查 | exercised=no | resolution=not_exercised：主路径移除 enableTokenSteering/maxAiCredits，模型推理本次通过，不证明原价格表/检查恢复"
+      "O1 | W2 | AI credit pricing check for MiniMax-M3 in the main agent's AWF instance (the main path removed enableTokenSteering and maxAiCredits) | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
       "source": "RQ3_annotation_materials/S010/workflow.diff",
@@ -240,7 +240,8 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:工作流策略门禁阻断 | PR #153 的合并 gate | exercised=no | resolution=not_exercised"
+      "O1 | NEW:workflow_policy_gate | Merge gate for PR #153 | exercised=no | resolution=not_exercised",
+      "O2 | W5 | Permission for GitHub Actions to submit an APPROVE review | exercised=no | resolution=not_exercised"
     ]
   },
   "S014": {
@@ -287,7 +288,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:运行产物契约不满足 | default/notes.json 的生成后校验 | exercised=no | resolution=not_exercised"
+      "O1 | NEW:artifact_contract_violation | Post-generation validation of default/notes.json | exercised=no | resolution=not_exercised"
     ]
   },
   "S015": {
@@ -334,7 +335,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:工作流推理预算耗尽 | 25000000 effective-token 上限下的推理 | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | NEW:workflow_inference_budget_exhausted | Inference under the 25,000,000 effective-token limit | exercised=yes | resolution=resolved_in_observed_run"
     ],
     "configuration_observations": {
       "source": "RQ3_annotation_materials/S015/workflow.diff",
@@ -392,7 +393,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 经本地 :10002 provider 代理与 api.githubcopilot.com 的可见 claude-sonnet-4.6 推理请求 | exercised=yes | resolution=resolved_in_observed_run，仅本次请求层面"
+      "O1 | W5 | claude-sonnet-4.6 inference request to api.githubcopilot.com via the local provider proxy on port 10002 (this request only) | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S017": {
@@ -439,7 +440,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W4 | chroot 内 /usr/local/bin/copilot 的启动/存在性 | exercised=no | resolution=not_exercised"
+      "O1 | W4 | Availability and launch of /usr/local/bin/copilot inside the chroot | exercised=no | resolution=not_exercised"
     ]
   },
   "S018": {
@@ -486,7 +487,7 @@
       }
     },
     "per_object_state": [
-      "O1 | INSUFFICIENT | 定时开放 PR 查询及数量阈值检查 | exercised=no | resolution=not_exercised"
+      "O1 | INSUFFICIENT | Scheduled query for open PRs and check against the count threshold | exercised=no | resolution=not_exercised"
     ]
   },
   "S019": {
@@ -533,7 +534,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | COPILOT_GITHUB_TOKEN 存在性预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for the presence of COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
     ]
   },
   "S020": {
@@ -578,7 +579,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W2 | 指定 claude-sonnet-4.6 的集成可用性 | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Availability of the specified claude-sonnet-4.6 model in the integration | exercised=no | resolution=not_exercised"
     ]
   },
   "S022": {
@@ -623,7 +624,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W4 | 加载 merge_awf_model_multipliers.cjs | exercised=no | resolution=not_exercised"
+      "O1 | W4 | Loading merge_awf_model_multipliers.cjs | exercised=no | resolution=not_exercised"
     ]
   },
   "S024": {
@@ -670,7 +671,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W4 | conclude_threat_detection 所需 threat-detect 命令的可用性 | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | W4 | Availability of the threat-detect command required by conclude_threat_detection | exercised=yes | resolution=resolved_in_observed_run"
     ],
     "configuration_observations": {
       "source": "RQ3_logs/S024/next_success.workflow.lock.yml",
@@ -718,7 +719,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:运行产物契约不满足 | 原 validate-upcoming 对变更集施加的路径契约 | exercised=unknown | resolution=insufficient_evidence"
+      "O1 | NEW:artifact_contract_violation | Original validate-upcoming path constraints on the change set | exercised=unknown | resolution=insufficient_evidence"
     ]
   },
   "S027": {
@@ -765,7 +766,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | CODEX_API_KEY/OPENAI_API_KEY 存在性预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for the presence of CODEX_API_KEY or OPENAI_API_KEY | exercised=no | resolution=not_exercised"
     ]
   },
   "S028": {
@@ -812,7 +813,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | COPILOT_GITHUB_TOKEN 预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
     ]
   },
   "S031": {
@@ -859,7 +860,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 原 classic PAT 的类型预检 | exercised=no | resolution=not_exercised：验证步骤移除、凭证来源改为 github.token"
+      "O1 | W5 | Type check for the original classic PAT (the workflow removed this check and switched to github.token) | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
       "source": "RQ3_annotation_materials/S031/workflow.diff",
@@ -919,7 +920,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W2 | claude-sonnet-4.6 的服务可用性 | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Service availability of claude-sonnet-4.6 | exercised=no | resolution=not_exercised"
     ]
   },
   "S034": {
@@ -966,7 +967,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 原 COPILOT_GITHUB_TOKEN Secret 的存在性预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
       "source": "RQ3_annotation_materials/S034/workflow.diff",
@@ -1030,7 +1031,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 原 COPILOT_GITHUB_TOKEN Secret 的存在性预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
     ]
   },
   "S037": {
@@ -1073,7 +1074,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | CODEX_API_KEY/OPENAI_API_KEY 预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for CODEX_API_KEY or OPENAI_API_KEY | exercised=no | resolution=not_exercised"
     ]
   },
   "S039": {
@@ -1116,7 +1117,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:模型服务限流 | 客户端经同可见 llm-share.duotify.com/v1 网关向 deepseek-v4-flash:0731 发起模型请求 | exercised=yes | resolution=resolved_in_observed_run，仅网关请求本次有实际响应"
+      "O1 | NEW:model_service_rate_limit | Request for deepseek-v4-flash:0731 through the same visible llm-share.duotify.com/v1 gateway (gateway response only, upstream account quota unknown) | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S041": {
@@ -1163,7 +1164,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | COPILOT_GITHUB_TOKEN 预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
     ]
   },
   "S042": {
@@ -1208,7 +1209,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:工作流策略门禁阻断 | checkout_pr_branch.cjs 对 fork runtime 的安全拒绝 | exercised=no | resolution=not_exercised"
+      "O1 | NEW:workflow_policy_gate | Safety restriction on fork execution in checkout_pr_branch.cjs | exercised=no | resolution=not_exercised"
     ]
   },
   "S044": {
@@ -1253,7 +1254,8 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | Actions 创建 PR 权限 | exercised=no | resolution=not_exercised：后次只输出 noop"
+      "O1 | W5 | Permission for GitHub Actions to create a PR (the later run produced a no-op) | exercised=no | resolution=not_exercised",
+      "O2 | W2/CANDIDATE:repository_feature_disabled | Issue creation in the same repository (POST /issues returned HTTP 410 again when the conclusion job tried to report the no-op) | exercised=yes | resolution=persists"
     ]
   },
   "S045": {
@@ -1296,7 +1298,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W2/CANDIDATE:仓库功能禁用 | 同仓库 Issues 功能与创建操作 | exercised=yes | resolution=persists"
+      "O1 | W2/CANDIDATE:repository_feature_disabled | Issue creation in the same repository | exercised=yes | resolution=persists"
     ]
   },
   "S047": {
@@ -1341,7 +1343,7 @@
       }
     },
     "per_object_state": [
-      "O1 | W5 | 原 COPILOT_GITHUB_TOKEN Secret 的存在性预检 | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
     ]
   }
 }

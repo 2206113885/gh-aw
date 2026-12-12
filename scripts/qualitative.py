@@ -14,8 +14,12 @@ from source import END
 STRATA = ["nonfork_has_success", "fork_has_success",
           "nonfork_always_failed", "fork_always_failed"]
 SHORT = dict(zip(STRATA, ["N-S", "F-S", "N-A", "F-A"]))
-NEW = ["NEW:模型服务限流", "NEW:工作流推理预算耗尽",
-       "NEW:运行产物契约不满足", "NEW:工作流策略门禁阻断"]
+NEW = [
+    "NEW:model_service_rate_limit",
+    "NEW:workflow_inference_budget_exhausted",
+    "NEW:artifact_contract_violation",
+    "NEW:workflow_policy_gate",
+]
 STATES = ["not_exercised", "resolved_in_observed_run", "persists", "insufficient_evidence"]
 AGENT = ["executed_successfully", "executed_with_problem", "not_executed"]
 MODES = ["M1", "M2", "M3", "M4", "UNDETERMINED"]
