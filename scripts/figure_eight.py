@@ -1,4 +1,4 @@
-"""Renderer for the three frozen Figure 6 panels."""
+"""Renderer for the three frozen Figure 8 panels."""
 
 import html
 import json
@@ -80,7 +80,7 @@ class SVG:
 
 
 def execution_traces() -> SVG:
-    s=SVG(340, "Figure 6. Error propagation in three workflow runs")
+    s=SVG(340, "Figure 8. Error propagation in three workflow runs")
     xs=[7,128,249]
     pw=114.5
     s.layer("background", "01 Three case panels and runtime containers")
@@ -185,7 +185,7 @@ def render(root, output):
         job=recorded[case]["roles"]["next_success"]
         if (actual_ids!=panel["run"] or labels!=expected[case] or job["observed_workflow_conclusion"]!="success" or
                 job["observed_job_conclusions"].get(panel["job"].lower())!="success"):
-            raise ValueError(f"Figure 6 panel differs from frozen case {case}")
+            raise ValueError(f"Figure 8 panel differs from frozen case {case}")
     path=output/"RQ3_error_propagation.svg"
     path.write_text(execution_traces().finish(),encoding="utf-8")
     return path

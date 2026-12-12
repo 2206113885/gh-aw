@@ -31,6 +31,13 @@ def verify(root, statistics, out):
     check("Fixed GH-AWTrace revision",screen["release_revision"],REVISION)
     check("Frozen UTC window",[screen["window_start_utc"],screen["window_end_utc"]],
           ["2026-06-23T20:38:22Z","2026-09-21T20:38:22Z"])
+    # The first three figures are the manuscript artwork.
+    for name, digest in {
+        "documentation-sync.pdf": "e48f7dd8c9182b16d56bae2b1bfdb16fb4174b767c60c412a15a4890212c3f29",
+        "gh-aw-architecture.pdf": "571fdca4d0dca89953503290358aea44aca740a2e7a8e83271788ff7f37fd6c7",
+        "study-flow.pdf": "1c7b66dff8ab7e4bcc3959a9cce01832ba5c07b072e008228891b902616e0ebd",
+    }.items():
+        check(f"Diagram SHA-256: {name}", hashlib.sha256((root/"figures"/name).read_bytes()).hexdigest(), digest)
     table1=[]
     for name,columns in [
         ("release",[5051,25014,4112526]),("cohort",[2150,7812,2453263]),
@@ -72,17 +79,17 @@ def verify(root, statistics, out):
         percentage(f"RQ1 {name} streak prevalence",paired[name]["cwf_workflows"],paired[name]["workflows"],pct)
     check("RQ1 Attempt classification transitions",paired["workflow_classification"],
           dict(both_cwf=5329,run_only_cwf=0,attempt_only_cwf=25))
-    fields("Figure 3 pooled",rq1["all_cwf_segments"],dict(median_length=4,p90_length=55))
-    fields("Figure 3 complete",rq1["complete_cwf_segments"],
+    fields("Figure 4 pooled",rq1["all_cwf_segments"],dict(median_length=4,p90_length=55))
+    fields("Figure 4 complete",rq1["complete_cwf_segments"],
            dict(segments=8136,failed_runs=60790,median_length=3,median_span_seconds=3312.5))
     truncated=rq1["censored_cwf_segments"]
-    fields("Figure 3 window-truncated",truncated,dict(segments=4949,failed_runs=224218,median_length=13,median_span_seconds=2503841))
+    fields("Figure 4 window-truncated",truncated,dict(segments=4949,failed_runs=224218,median_length=13,median_span_seconds=2503841))
     percentage("RQ1 window-truncated streak share",truncated["segments"],rq1["cwf_segments"],37.82)
     percentage("RQ1 window-truncated share of streak failures",truncated["failed_runs"],rq1["cwf_failed_runs"],78.67)
     fields("RQ1 equal-workflow sensitivity",rq1["one_per_workflow"],dict(segments=5355,median_length=12,median_span_seconds=1811999))
-    # Hash compares every input point for Figure 3 against the original CSV.
+    # Hash compares every input point for Figure 4 against the original CSV.
     expected=json.loads((root/"data/provenance.json").read_text())["original_sha256"]["rq1_segments"]
-    check("Figure 3 full series SHA-256",hashlib.sha256((out/"RQ1_segments.csv").read_bytes()).hexdigest(),expected)
+    check("Figure 4 full series SHA-256",hashlib.sha256((out/"RQ1_segments.csv").read_bytes()).hexdigest(),expected)
 
     fields("RQ2 sample",rq2,dict(samples=100,runs=200,unique_repositories=99))
     table2=rq2["sampling"]
@@ -95,14 +102,17 @@ def verify(root, statistics, out):
     fields("Table 2 totals",row,dict(candidate_streaks=7682,endpoint_pairs=60,fallback_pairs=40))
     write_csv(out/"table2-sampling.csv",table2+[row])
 
-    fields("Figure 4 stage",rq2["stage"],dict(pre_activation=10,activation=85,agent=95,detection=1,safe_outputs=5,conclusion=3,custom_job=1))
-    fields("Figure 4 causes",rq2["cause"],dict(W5=114,W2=32,W4=24,W3=4,W8=2,INSUFFICIENT=8))
+    fields("Figure 5 stage",rq2["stage"],dict(pre_activation=10,activation=85,agent=95,detection=1,safe_outputs=5,conclusion=3,custom_job=1))
+    fields("Figure 5 causes",rq2["cause"],dict(W5=114,W2=32,W4=24,W3=4,W8=2,INSUFFICIENT=8))
     percentage("RQ2 before main agent",rq2["stage"]["pre_activation"]+rq2["stage"]["activation"],rq2["runs"],47.5,1)
     for key,expected in {"W5":57,"W2":16,"W4":12}.items():
         percentage(f"RQ2 {key} share",rq2["cause"][key],rq2["runs"],expected)
     check("RQ2 Activation W5",rq2["activation_w5"],67)
     for row,values in zip(rq2["strata"],[[10,11,7,33],[30,8,24,23],[33,9,22,26],[41,4,32,13]]):
-        fields(f"Figure 4 {row['stratum']}",row,dict(zip(("w5","w2","activation","agent"),values)))
+        fields(f"Figure 5 {row['stratum']}",row,dict(zip(("w5","w2","activation","agent"),values)))
+    for label, expected in zip(("N-S", "F-S", "N-A", "F-A", "All"),
+                               ([4, 12, 9], [13, 5, 7], [16, 5, 4], [19, 2, 4], [52, 24, 24]), strict=True):
+        check(f"Figure 6 recurrence: {label}", rq2["recurrence"][label], expected)
     tab3=rq2["extensions"]
     for row,expected in zip(tab3,[[6,4],[4,3],[3,3],[7,4]]):
         fields(f"Table 3 {row['category']}",row,dict(runs=expected[0],streaks=expected[1]))
@@ -123,10 +133,10 @@ def verify(root, statistics, out):
         check(f"RQ2 printed kappa {key}",round(obs["kappa"],3),kappa)
 
     fields("RQ3 study design",rq3,dict(cases=28,both_rq_identity_rows=28,historic_job_run_records=54,historic_workflow_definitions=53))
-    fields("Figure 2 follow-up strata",rq3["strata"],dict(nonfork_has_success=15,fork_has_success=13))
+    fields("Figure 3 follow-up strata",rq3["strata"],dict(nonfork_has_success=15,fork_has_success=13))
     fields("RQ3 boundaries",rq3["boundary"],dict(complete=21,left=7))
-    check("Figure 5a original-operation states by relation",rq3["by_relation"],[[17,2,0,0],[3,3,2,1]])
-    check("Figure 5b original-operation states by agent",rq3["by_agent"],[[12,4,2,1],[1,1,0,0],[7,0,0,0]])
+    check("Figure 7a original-operation states by relation",rq3["by_relation"],[[17,2,0,0],[3,3,2,1]])
+    check("Figure 7b original-operation states by agent",rq3["by_agent"],[[12,4,2,1],[1,1,0,0],[7,0,0,0]])
     percentage("RQ3 untested operation",rq3["operation"]["not_exercised"],rq3["cases"],71.4,1)
     fields("Table 4",rq3["modes"],dict(M1=5,M2=16,M3=5,M4=5,UNDETERMINED=3))
     write_csv(out/"table4-ending-modes.csv",[dict(mode=mode,cases=n) for mode,n in rq3["modes"].items()])

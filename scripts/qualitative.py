@@ -177,6 +177,18 @@ def summarize_rq2(streaks_selected, samples, runs, by_coder, output):
                 for key,row in profile_rows.items() for code,n in sorted(row[dimension].items())])
     table3 = [dict(category=code,runs=categories[code],
                    streaks=sum(any(code in r["categories"] for r in pair) for pair in by_case.values())) for code in NEW]
+    # Each streak contributes once. A W5 recurrence requires W5 in both
+    # selected runs and an independently coded same-cause relation.
+    recurrence = {}
+    for key, label in (*SHORT.items(), ("pooled", "All")):
+        cases = [i for i in coded if key == "pooled" or streaks_selected[i]["stratum"] == key]
+        recurring = [i for i in cases if i in same]
+        both = sum(all("W5" in r["categories"] for r in by_case[i]) for i in recurring)
+        recurrence[label] = [both, len(recurring) - both, len(cases) - len(recurring)]
+    write_csv(output/"RQ2_recurrence.csv", [
+        dict(stratum=label, recurring_both_w5=a, recurring_other=b, other_relations=c)
+        for label, (a, b, c) in recurrence.items()
+    ])
     comparisons={}
     for endpoint in (True,False):
         cases=[case for case,r in streaks_selected.items() if r["endpoint"]==endpoint]
@@ -187,7 +199,7 @@ def summarize_rq2(streaks_selected, samples, runs, by_coder, output):
             no_success=sum(streaks_selected[case]["boundary"]=="both_edges" for case in cases))
     return dict(samples=len(samples),runs=len(runs),unique_repositories=len({r["repo_id"] for r in samples}),
             stage=stages,cause=categories,activation_w5=sum(r["stage"]=="activation" and "W5" in r["categories"] for r in runs),
-            strata=strata_rows,profiles=profile_rows,extensions=table3,
+            strata=strata_rows,profiles=profile_rows,recurrence=recurrence,extensions=table3,
             extension_affected_runs=sum(bool(r["categories"]&extensions) for r in runs),
             extension_affected_streaks=sum(any(r["categories"]&extensions for r in pair) for pair in by_case.values()),
             relation=Counter(relation.values()),same_and_both_w5=sum(all("W5" in r["categories"] for r in by_case[i]) for i in same),
