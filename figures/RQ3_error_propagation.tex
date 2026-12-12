@@ -1,0 +1,209 @@
+% Figure 8   |   Local errors in successful GH-AW runs
+% Build with Tectonic or XeLaTeX. Coordinates and nominal sizes in PDF points.
+% Evidence index: ../evidence/cases.md.
+\documentclass[border=0pt]{standalone}
+\usepackage{lmodern}
+\usepackage{fontspec}
+\setmainfont[BoldFont=lmroman10-bold.otf]{lmroman10-regular.otf}
+\setmonofont{lmmono10-regular.otf}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{Ink}{HTML}{111827}
+\definecolor{Blue}{HTML}{4477AA}
+\definecolor{Orange}{HTML}{D9822B}
+\definecolor{Teal}{HTML}{86C7B6}
+\definecolor{Mist}{HTML}{E1E5EA}
+% Semantic inks are dark tints of the paper palette for small printed text.
+\colorlet{Wire}{Ink!66!Mist}
+\colorlet{Edge}{Blue!65!Wire}
+\colorlet{Info}{Ink!82!Blue}
+\colorlet{Muted}{Ink!75!Mist}
+\colorlet{Blocked}{Orange!63!black}
+\colorlet{Recovered}{Teal!46!black}
+\newcommand{\Main}{\fontsize{8.35bp}{10bp}\selectfont}
+\newcommand{\Small}{\fontsize{8.25bp}{9.75bp}\selectfont}
+\newcommand{\BoldName}{\fontsize{8.25bp}{10bp}\selectfont\bfseries}
+\newcommand{\CaseFont}{\fontsize{8.5bp}{10.2bp}\selectfont}
+\newcommand{\TT}[1]{{\ttfamily #1}}
+\tikzset{
+ every node/.style={inner sep=0pt,outer sep=0pt,text=Ink,font=\Main,align=center},
+ header/.style={draw=Ink!82!Mist,line width=.84bp},
+ divide/.style={draw=Ink!29!Mist,line width=.63bp},
+ guide/.style={draw=Ink!12!Mist,line width=.4bp,dash pattern=on 1.8bp off 2.1bp},
+ boundary/.style={draw=Edge,line width=.78bp},
+ error/.style={draw=Orange,line width=1.33bp,line cap=butt,line join=round},
+ record/.style={draw=Wire,line width=.67bp,-{Stealth[length=3.5bp,width=3.2bp]}},
+ transfer/.style={record,dash pattern=on 2.25bp off 1.7bp},
+ context/.style={font=\Small,fill=Mist!57,inner xsep=3.4bp,inner ysep=2.25bp,
+                 text height=5.95bp,text depth=1.65bp,anchor=west,text=Muted},
+ casehead/.style={anchor=west,font=\CaseFont},
+ container/.style={fill=white,inner xsep=2.8bp,text=Info},
+ state/.style={text=Ink!79!Teal},
+}
+% Center the entire circled heading using the measured maximum line width.
+% Each x origin is the midpoint of the actual guides, in PDF points.
+\newlength{\RowA}
+\newlength{\RowB}
+\newcommand{\LastColumn}{344.744}
+\newcommand{\Axis}[4]{%
+ \begin{pgfinterruptpicture}%
+ \settowidth{\RowA}{{\normalfont\Main #3}}\settowidth{\RowB}{{\normalfont\Main #4}}%
+ \ifdim\RowB>\RowA\setlength{\RowA}{\RowB}\fi
+ \xdef\HeadingShift{\the\dimexpr-\RowA/2\relax}%
+ \end{pgfinterruptpicture}%
+ \begin{scope}[shift={(#1,11)},xshift=\HeadingShift]
+ \draw[draw=Blue,line width=.62bp] (-1.1,0) circle[radius=4.65bp];
+ \node[font=\Small,text=Info] at (-1.1,0) {#2};
+ \node[anchor=west,align=left,text=Info] at (5.75,0) {#3\\#4};
+ \end{scope}}
+\newcommand{\Case}[4]{%
+ \node[casehead] at (1.2,#1) {{\BoldName (#2)\hspace{3.6bp}#3} (\TT{#4})};}
+\newcommand{\Cut}[2]{\draw[error,line width=1.5bp] (#1,#2-3.65) -- (#1,#2+3.65);}
+\newcommand{\Job}[2]{%
+ \node (job#1) at (253,#1) {#2: success};
+ \node[state] (wf#1) at (\LastColumn,#1) {Success};
+ \draw[record] ([xshift=5bp]job#1.east) -- ([xshift=-5bp]wf#1.west);}
+% In (a) and (b) the same two x positions mark child and wrapper exit codes.
+% The body is deliberately taller in (a) to accommodate the prior output.
+\newcommand{\Harness}[5]{%
+ \draw[boundary] (94,#1-29) rectangle (185,#1+#5);
+ \node[container] at (139.5,#1-29) {#2};
+ \node at (121,#1-17.8) {#3};
+ \node at (166,#1-17.8) {Harness};
+ \node at (121,#1-7.3) {\TT{exit 1}};
+ \node at (166,#1-7.3) {\TT{exit #4}};}
+\newcommand{\Guides}[2]{%
+ \foreach \g in {91,188.5,319} \draw[guide] (\g,#1) -- (\g,#2);}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=-1bp]
+\path[use as bounding box] (0,0) rectangle (370.488,464.5);
+\Axis{45.5}{1}{Operation}{results}
+\Axis{139.75}{2}{Process}{exit status}
+\Axis{253.75}{3}{Step / job}{outcomes}
+\Axis{\LastColumn}{4}{Workflow}{conclusion}
+\draw[header] (0,24) -- (370.488,24);
+\foreach \y in {111,229,327} \draw[divide] (0,\y) -- (370.488,\y);
+% Short, discontinuous vertical guides are alignment aids, not job borders.
+\Guides{49}{102}
+\Guides{144}{216}
+\Guides{260}{314}
+\Guides{352}{430}
+
+\begin{scope}[shift={(0,-1)}]
+% (a) S031, 30577251349/1. Data predates the failing process exit.
+% 4_agent.txt L1231-1246, 1253-1261, 1289-1290.
+\Case{36.3}{a}{Devin remediate}{S031}
+\node[context] at (139,36.3) {Classic PAT precheck: not exercised};
+\node at (45,59.4) {Model stream error};
+\node[font=\Small,anchor=west] at (1.2,70.3) {{\addfontfeatures{LetterSpace=-1.75}missing}\hspace{1.95bp}\TT{finish\_reason}};
+\Harness{79}{Harness}{Copilot child}{0}{26}
+\draw[error] (6,79.9) -- (139.5,79.9);
+\Cut{139.5}{79.9}
+\node (accept) at (139.5,88.8) {Accepts \TT{noop}};
+\node at (139.5,99) {Stops retries};
+\node[font=\Small,draw=Wire!60,fill=Mist!25,line width=.47bp,
+      inner xsep=4.4bp,inner ysep=1.45bp] (existing) at (45,93.3) {Previously written\\\TT{noop}};
+\draw[transfer] (existing.east |- accept.west) -- ([xshift=-3bp]accept.west);
+\draw[record] (146,79.9) -- (213,79.9);
+\Job{80}{Agent Job}
+
+\end{scope}
+\begin{scope}[shift={(0,-3.5)}]
+% (b) S010, 30246420757/1. The main and auxiliary invocations are distinct.
+% 5_agent.txt L1742-1749, 1772-1773. 4_detection.txt L477-516, 539-541, 629-662.
+% Lock L1545-1548, 1644-1652. Both steps set continue-on-error. The observed
+% failure is in the execution step. The parser's warning is an application output.
+\Case{130.35}{b}{Agentic Wiki Writer}{S010}
+\node[anchor=west,align=left,font=\Small,text=Muted,fill=Mist!57,
+      inner xsep=3.4bp,inner ysep=1.9bp] at (139,130.35)
+ {Main-agent credit check: not exercised\\Constraints removed; main agent: \TT{exit 0}};
+\begin{scope}[shift={(0,8)}]
+\node at (45,148.8) {Auxiliary Detection};
+\node at (45,159.9) {Model call: \TT{HTTP 400}};
+\node at (45,178.8) {AI credits pricing error};
+\Harness{169}{Detection harness}{Child}{1}{16.5}
+\node at (139.5,178.8) {Retries exhausted};
+\draw[boundary] (192,140) rectangle (315,203.2);
+\node[container] at (253.5,140) {Detection Job};
+\node at (249,149.8) {Execution step};
+\node at (249,159.6) {\TT{outcome=failure}};
+\draw[error] (6,169) -- (200,169);
+\Cut{200}{169}
+\node[font=\Small,anchor=west] at (204,169) {\TT{continue-on-error: true}};
+\draw[draw=Edge!70,line width=.47bp] (197,177) -- (304,177);
+\draw[transfer] (286,159.6) -- (310,159.6) -- (310,186) -- (290,186);
+\node at (249,186) {Result parsing step};
+\node at (249,196.4) {\TT{ERR\_PARSE} warning};
+\Job{213}{Detection Job}
+\end{scope}
+
+\end{scope}
+\begin{scope}[shift={(0,2)}]
+% (c) S044, 30253409242/1. This whole branch runs inside the Conclusion Job.
+% 1_safe_outputs.txt L305-307. 0_conclusion.txt L294, 319, 324-331.
+\Case{243}{c}{Documentation Sync}{S044}
+\node[context,inner ysep=1.35bp] at (139,237.2) {PR creation: not exercised};
+\node[context,fill=Orange!10,text=Blocked,inner ysep=1.35bp] at (139,248.5) {\makebox[98.46365bp][l]{Issue creation: persists}};
+\draw[boundary] (192,258) rectangle (315,308.5);
+\node[container] at (253.5,258) {Conclusion Job};
+\node[font=\Small] at (222,267.4) {\TT{POST /issues}};
+\draw[record] (222,272.2) -- (222,276.7);
+\node at (222,282.5) {\TT{HTTP 410}};
+\draw[error] (241.4,282.5) -- (248,282.5);
+\Cut{248}{282.5}
+\node[font=\Small,anchor=east] at (311.5,282.5) {Catch exception};
+\node[font=\Small,anchor=east] at (311.5,292.6) {\TT{core.warning(...)}};
+\node[anchor=east] at (311.5,302.3) {Normal return};
+\Job{317}{Conclusion Job}
+\end{scope}
+
+\begin{scope}[shift={(0,10)}]
+% (d) S016, 34151287423/2. 4_agent.txt L4889-4918, 4940-4945, 6970-6973.
+% 1_safe_outputs.txt L1285-1297. Both selected job conclusions come from
+% the historical job records. The report signal is independent of the exits.
+\Case{330}{d}{Repo Assist}{S016}
+\node[context,fill=Teal!22,text=Recovered] at (139,330) {Model request: observed recovery};
+\node at (45.5,345.4) {GitHub MCP reads};
+\node at (45.5,355.4) {\TT{HTTP 401}};
+% The stop is anchored to the agent report. No signal-to-exit edge.
+\draw[error] (45.5,361) -- (45.5,368.6);
+\draw[error,line width=1.5bp] (41.85,368.6) -- (49.15,368.6);
+\node at (45.5,375.1) {Agent calls};
+\node at (45.5,385.1) {\TT{report\_incomplete}};
+\node[font=\Small] at (45.5,397.3) {Safe Outputs MCP};
+\node at (45.5,407.4) {Receipt: success};
+\node[font=\Small,text=Muted] at (45.5,417.6) {(before exit)};
+\node[font=\Small,text=Blocked,inner xsep=3.5bp,inner ysep=2bp,
+      draw=Orange!70,line width=.49bp,anchor=west]
+ at (1.2,430.5) {Repository triage: blocked};
+\node (main) at (139.5,349) {Main process \TT{exit 0}};
+\draw[record] (139.5,354) -- (139.5,361);
+\node (return) at (139.5,367) {Harness \TT{exit 0}};
+\node (agent) at (253,367) {Agent Job: success};
+\draw[record] ([xshift=4bp]return.east) -- ([xshift=-4bp]agent.west);
+\draw[boundary] (192,381) rectangle (315,419.6);
+\node[container] at (253.5,381) {Safe Outputs Job};
+\node[font=\Small] at (253.5,391.7) {After process exit};
+\node at (253.5,402.1) {Warning logged};
+\node at (253.5,412.5) {Report processed};
+\draw[transfer] (78,407.4) -- (192,407.4);
+\node[font=\Small,text=Muted] at (137,400.4) {Report signal};
+\node (outputs) at (253,430.5) {Safe Outputs Job: success};
+\node[state] (wfD) at (\LastColumn,398.75) {Success};
+\draw[record,rounded corners=2bp] ([xshift=4bp]agent.east) -| ([yshift=5bp]wfD.north);
+\draw[record,rounded corners=2bp] ([xshift=4bp]outputs.east) -| ([yshift=-5bp]wfD.south);
+\end{scope}
+
+\begin{scope}[shift={(0,13)}]
+% Key. The end bar is a propagation boundary, not a recovery marker.
+\draw[divide] (0,437) -- (370.488,437);
+\draw[error] (6,445.5) -- (25,445.5);
+\Cut{25}{445.5}
+\node[anchor=west,font=\Small] at (30,445.5) {Error propagation stopped};
+\draw[record] (150,445.5) -- (170,445.5);
+\node[anchor=west,font=\Small] at (175,445.5) {Execution / outcome};
+\draw[transfer] (277,445.5) -- (297,445.5);
+\node[anchor=west,font=\Small] at (302,445.5) {Data / report};
+\end{scope}
+\end{tikzpicture}
+\end{document}

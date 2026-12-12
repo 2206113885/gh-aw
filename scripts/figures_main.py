@@ -82,10 +82,8 @@ def render(root, output, results):
                 plt.close(fig)
             subprocess.run([inkscape, str(svg), "--export-filename="+str(figures/(name+".pdf"))],
                            env=env, check=True)
-        # Figure 8 uses the original sans-serif typeface.
         panel = figure_eight.render(root, work)
-        subprocess.run([inkscape, str(panel), "--export-filename="+str(figures/(PLOTS[-1]+".pdf"))],
-                       check=True)
+        shutil.copyfile(panel, figures/(PLOTS[-1]+".pdf"))
 
     report = {
         "files": {str(i): name+".pdf" for i, name in enumerate(DIAGRAMS + PLOTS, 1)},
@@ -94,6 +92,6 @@ def render(root, output, results):
         "figure6": {"columns": ["recurring_both_w5", "recurring_other", "other_relations"],
                     "counts": r2["recurrence"]},
         "figure7": {"states": plot_rq3.STATES, "by_relation": r3["by_relation"], "by_agent": r3["by_agent"]},
-        "figure8_cases": [p["id"] for p in figure_eight.CASES],
+        "figure8_cases": list(figure_eight.CASES),
     }
     (output/"figure-data.json").write_text(json.dumps(report, indent=2)+"\n")

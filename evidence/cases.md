@@ -118,7 +118,7 @@ The last failure records artifact validation failure. The next success filters o
 
 Archive [`logs/148621169.tar`](https://huggingface.co/datasets/jaykay9999/GHAWTrace/blob/f50c109e3ebd832169f1035079943afe23c30dd7/logs/148621169.tar)
 
-Model inference resumes after the changed workflow removes token steering and disables the maximum-credit constraint.
+**Agentic Wiki Writer** (`baizhiheizi/mixin_bot`). The workflow removed token steering and disabled the credit limit by setting `GH_AW_MAX_AI_CREDITS` to `-1`. The main agent resumed inference without exercising the original pricing check.
 
 | Run ID | Attempt | Role | ZIP member |
 | --- | ---: | --- | --- |
@@ -128,8 +128,15 @@ Model inference resumes after the changed workflow removes token steering and di
 
 - Run `30245362243` / attempt 1, `5_agent.txt` L1691: Prior request fails because model pricing is unavailable.
 - Run `30246420757` / attempt 1, `5_agent.txt` L1459–1460: Main agent starts and initializes.
-- Run `30246420757` / attempt 1, `5_agent.txt` L1743–1745: Main agent process exits normally.
-- The workflow removed token steering and set the maximum credits to −1.
+- Run `30246420757` / attempt 1, `5_agent.txt` L1743–1749: The main agent process and its harness both exited with code 0.
+
+**Figure 8b — Step-level error handling in a separate Detection instance**
+
+- Run `30246420757` / attempt 1, `4_detection.txt` L476–480: The auxiliary model call returned HTTP 400 because AI credits pricing was unavailable for MiniMax-M3.
+- Run `30246420757` / attempt 1, `4_detection.txt` L509–516: The child process exited with code 1. After exhausting retries, the Detection harness also exited with code 1.
+- Run `30246420757` / attempt 1, `4_detection.txt` L629–651: The parser received the execution step's `outcome=failure` and emitted an `ERR_PARSE` warning when it found no detection result.
+
+In the workflow at the run's head commit, the [execution step](https://github.com/baizhiheizi/mixin_bot/blob/84e356a1893604a792a355b8b874a3c250f6e4de/.github/workflows/agentic-wiki-writer.lock.yml#L1545-L1548) and [result parsing step](https://github.com/baizhiheizi/mixin_bot/blob/84e356a1893604a792a355b8b874a3c250f6e4de/.github/workflows/agentic-wiki-writer.lock.yml#L1644-L1652) each set `continue-on-error: true`. The [recorded conclusions](auxiliary_records.json) for the Detection job and workflow were both `success` (`S010.roles.next_success`).
 
 ## S015
 

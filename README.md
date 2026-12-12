@@ -4,7 +4,7 @@ Replication package for the study of consecutive failures in GitHub Agentic Work
 
 ## Run locally
 
-Use Python 3.14. For all eight PDFs, put Inkscape on PATH and install Latin Modern Roman 10 Regular. If font discovery fails, set `LMROMAN_FONT` to the full path of `lmroman10-regular.otf`. Figure 8 uses Arial or a system fallback.
+Use Python 3.14. For Figures 4–7, put Inkscape on PATH and install Latin Modern Roman 10 Regular. If font discovery fails, set `LMROMAN_FONT` to the full path of `lmroman10-regular.otf`. For Figure 8, put [Tectonic](https://tectonic-typesetting.github.io/) on PATH (tested with 0.17.0). Tectonic may download TeX packages and Latin Modern fonts on first use.
 
 ```sh
 python3.14 -m venv .venv
@@ -13,9 +13,11 @@ python -m pip install -r requirements.txt
 python reproduce.py --output results
 ```
 
-After setup, the analysis runs offline. Expect 212 checks in `results/checks.json`. Use `--statistics-only` to skip rendering and its system dependencies.
+The statistical analysis runs offline. Expect 212 checks in `results/checks.json`. Use `--statistics-only` to skip rendering and its system dependencies.
 
 `results/figures/` contains the original vector diagrams (1–3), the plots computed from streaks, failure pairs and endings (4–7), and the case traces (8). See `results/figure-data.json` for the file map and counts. `results/RQ2_recurrence.csv` records the Figure 6 counts by stratum, counting each sampled pair once.
+
+The Figure 8 renderer compiles the [TikZ source](figures/RQ3_error_propagation.tex) after checking the four panels against the frozen run IDs, attempts, labels, and job and workflow conclusions. In panel order, the cases are [S031](evidence/cases.md#s031), [S010](evidence/cases.md#s010), [S044](evidence/cases.md#s044), and [S016](evidence/cases.md#s016). To build just the artwork offline after caching the TeX dependencies, run `tectonic --only-cached --outdir results/figures figures/RQ3_error_propagation.tex` from the project root with `results/figures/` already present.
 
 ## Methods and evidence
 
