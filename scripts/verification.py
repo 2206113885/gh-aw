@@ -159,7 +159,7 @@ def verify_case_index(root, raw=None):
     sections=re.split(r"^## (S\d{3})\s*$",text,flags=re.M)
     cases={case:body for case,body in zip(sections[1::2],sections[2::2])}
     anchors=re.findall(r"\[(S\d{3})\]\(#(s\d{3})\)",sections[0])
-    if len(cases)!=12 or {case for case,_ in anchors}!=set(cases) or any(case.lower()!=anchor for case,anchor in anchors):
+    if len(cases)!=13 or {case for case,_ in anchors}!=set(cases) or any(case.lower()!=anchor for case,anchor in anchors):
         raise ValueError("Case anchors differ from the manuscript evidence IDs")
     archived={(r["repo_id"],r["run_id"],r["attempt"]):r for r in read_csv(root/"evidence/archive_members.csv")}
     sample={r["sample_id"]:r for r in read_csv(root/"data/rq2_streaks.csv")}
@@ -205,8 +205,8 @@ def verify_case_index(root, raw=None):
                         lines=z.read(member).decode("utf-8-sig",errors="replace").splitlines()
                     if not 1<=int(first)<=int(last or first)<=len(lines):
                         raise ValueError(f"{case} log location is outside its archived member")
-        if total!=37:
-            raise ValueError(f"Expected 37 manuscript case ZIPs, found {total}")
-        print(f"Verified {total} original ZIPs and cited log positions for all 12 manuscript cases.")
+        if total!=40:
+            raise ValueError(f"Expected 40 manuscript case ZIPs, found {total}")
+        print(f"Verified {total} original ZIPs and cited log positions for all 13 manuscript cases.")
     else:
-        print("Verified 12 case anchors, run/attempt pairs and archive locations from the packaged records.")
+        print("Verified 13 case anchors, run/attempt pairs and archive locations from the packaged records.")

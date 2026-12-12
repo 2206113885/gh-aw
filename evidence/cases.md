@@ -4,7 +4,7 @@ Open the linked TAR and locate the ZIP for the indicated run and attempt. Line n
 
 Across the sample, the archive path is `logs/{repo_id}.tar` and the member is `{run_id}/attempt-{attempt}.zip`. The release runs table supplies `head_sha` by repository and run ID.
 
-[S044](#s044) [S034](#s034) [S025](#s025) [S005](#s005) [S054](#s054) [S084](#s084) [S014](#s014) [S010](#s010) [S015](#s015) [S024](#s024) [S031](#s031) [S016](#s016)
+[S044](#s044) [S045](#s045) [S034](#s034) [S025](#s025) [S005](#s005) [S054](#s054) [S084](#s084) [S014](#s014) [S010](#s010) [S015](#s015) [S024](#s024) [S031](#s031) [S016](#s016)
 
 ## S044
 
@@ -22,6 +22,25 @@ The last failure records PR creation denial and a failed fallback issue. The nex
 - Run `30253409242` / attempt 1, `3_agent.txt` L1413–1417: Agent and harness exit normally.
 - Run `30253409242` / attempt 1, `1_safe_outputs.txt` L303–307: Safe Outputs processes its sole no-op message.
 - Run `30253409242` / attempt 1, `0_conclusion.txt` L325–331: Conclusion Job logs an HTTP 410 warning after attempting to post an issue.
+
+## S045
+
+Archive [`logs/1201302130.tar`](https://huggingface.co/datasets/jaykay9999/GHAWTrace/blob/f50c109e3ebd832169f1035079943afe23c30dd7/logs/1201302130.tar)
+
+**Smoke Long Session** (`Ditto190/gh-aw-mcpg`). Issue creation remained blocked when the Conclusion Job tried to report a no-op.
+
+| Run ID | Attempt | Role | ZIP member |
+| --- | ---: | --- | --- |
+| `29681730185` | 1 | Early failure (1/2) | `29681730185/attempt-1.zip` |
+| `30195038769` | 1 | Late failure (2/2) | `30195038769/attempt-1.zip` |
+| `30740192987` | 1 | Next success | `30740192987/attempt-1.zip` |
+
+- Run `30195038769` / attempt 1, `1_safe_outputs.txt` L255–265: Safe Outputs failed to create the test report issue. The repository had issues disabled (HTTP 410).
+- Run `30740192987` / attempt 1, `1_safe_outputs.txt` L249–250: Safe Outputs recorded a single no-op.
+- Run `30740192987` / attempt 1, `0_conclusion.txt` L24–30: The job loaded `github/gh-aw-actions` at `02920413`.
+- Run `30740192987` / attempt 1, `0_conclusion.txt` L377–385: The request to create the no-op issue returned HTTP 410. The job logged a warning.
+
+The [workflow at the run's head commit](https://github.com/Ditto190/gh-aw-mcpg/blob/058ded021c4256fa0f37b40dfe0e610e199aa868/.github/workflows/smoke-long-session.lock.yml#L1176-L1196) enabled issue reporting for no-ops. The [S045 handler](https://github.com/github/gh-aw-actions/blob/029204130cb73f6ba684e56428c7f3e9319b708c/setup/js/handle_noop_message.cjs#L240-L248) and the [S044 handler](https://github.com/github/gh-aw-actions/blob/8c7d04ebf1ece56cd381446125da3e0f6896294a/setup/js/handle_noop_message.cjs#L231-L239) both catch the exception from `ensureAgentRunsIssue()`, call `core.warning(...)`, and return. The [recorded conclusions](auxiliary_records.json#L792-L795) for the Conclusion Job and workflow were both `success` (`S045.roles.next_success`).
 
 ## S034
 

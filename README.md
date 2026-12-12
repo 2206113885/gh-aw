@@ -35,7 +35,7 @@ python reproduce.py --raw /path/to/ghawtrace --output rebuilt-results
 python reproduce.py --fetch source-metadata --output rebuilt-results
 ```
 
-With the original `logs/` directory, verify the 37 ZIP archives and log references for the 12 cited cases.
+With the original `logs/` directory, verify the 40 ZIP archives and log references for the 13 cited cases.
 
 ```sh
 python reproduce.py --statistics-only --evidence-raw /path/to/ghawtrace --output evidence-check
