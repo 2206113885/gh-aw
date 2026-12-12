@@ -166,7 +166,7 @@ def verify_case_index(root, raw=None):
     paired=defaultdict(set)
     for r in read_csv(root/"data/rq2_runs.csv"):
         paired[r["sample_id"]].add((r["run_id"],r["attempt"]))
-    endings={r["sample_id"]:(r["next_success_run_id"],r["next_success_final_attempt"]) for r in read_csv(root/"data/rq3_endings.csv")}
+    endings={r["sample_id"]:(r["success_run_id"],r["success_attempt"]) for r in read_csv(root/"data/rq3_endings.csv")}
     indexed = defaultdict(dict)
     for case,body in cases.items():
         repo=sample[case]["repo_id"]

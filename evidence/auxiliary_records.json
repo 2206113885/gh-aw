@@ -2,34 +2,18 @@
   "S001": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "8ece2a8605d37214e27d86e43b239e2d38e66187",
         "log_last_timestamp": "2026-08-21T21:40:05.9986121Z",
         "latest_job_completion": "2026-08-21T21:40:08Z",
         "source_sha256": "a556ea2601888224bdb88146452989c901182ec8cdcb87948204784543c8010c"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "049ebe68f69c679870a3ce4788cab25379b4429b",
         "log_last_timestamp": "2026-08-21T22:21:43.4771973Z",
         "latest_job_completion": "2026-08-21T22:21:45Z",
@@ -38,41 +22,25 @@
     },
     "per_object_state": [
       "O1 | W4 | CLI launch at the original path inside the chroot | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The alternative Copilot entry point worked. Output quality was unverified."
   },
   "S002": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "collect": "success",
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"collect": "success", "pre_activation": "success", "activation": "success", "agent": "failure", "detection": "success", "conclusion": "success"},
         "workflow_blob": "7e82ea7cff96d6e08a230a6e01c035375728c10b",
         "log_last_timestamp": "2026-09-18T23:28:48.8455394Z",
         "latest_job_completion": "2026-09-18T23:28:50Z",
         "source_sha256": "aa6b994d34047a996dad8099cbd4e9eaade55b6da8dac917f1d73563cea7b23a"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "collect": "success",
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"collect": "success", "pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "conclusion": "success"},
         "workflow_blob": "7e82ea7cff96d6e08a230a6e01c035375728c10b",
         "log_last_timestamp": "2026-09-19T00:00:30.9582289Z",
         "latest_job_completion": "2026-09-19T00:00:32Z",
@@ -81,39 +49,26 @@
     },
     "per_object_state": [
       "O1 | W5 | Same visible service and model request | exercised=yes | resolution=resolved_in_observed_run"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "m1_scope": "client_to_visible_service_model_request",
+    "outcome": "Inference completed normally despite a persistence warning in the auxiliary reflect step."
   },
   "S006": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "detection": "skipped",
-          "conclusion": "success",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "detection": "skipped", "conclusion": "success", "safe_outputs": "skipped"},
         "workflow_blob": "465452023546b85dfc5802f13b358e218bc6626d",
         "log_last_timestamp": "2026-09-10T03:47:21.6922680Z",
         "latest_job_completion": "2026-09-10T03:47:23Z",
         "source_sha256": "8434d87c3b566d02abe7d2dab253f3ccd6f93a37d390273cad7cade6d6432503"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "d6d0918fd78427d643475a8a3ce064b523577a5f",
         "log_last_timestamp": "2026-09-10T06:11:24.7078372Z",
         "latest_job_completion": "2026-09-10T06:11:27Z",
@@ -122,39 +77,25 @@
     },
     "per_object_state": [
       "O1 | W2 | Availability of the selected model in the integration | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The replacement model ran and chose a no-op. The original model’s availability remains unknown."
   },
   "S010": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "f199d1a73355722389f2b9875d1732238dee56b9",
         "log_last_timestamp": "2026-07-27T07:16:50.0134249Z",
         "latest_job_completion": "2026-07-27T07:16:51Z",
         "source_sha256": "4f6a6b504b5054f725de98ec603d896944bd76dae2982a780e8fcb860aebfd94"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "30d11ffa913d83c8b6d258de45ae38aea78b8ab9",
         "log_last_timestamp": "2026-07-27T07:42:56.7555150Z",
         "latest_job_completion": "2026-07-27T07:43:00Z",
@@ -177,41 +118,25 @@
           "observation": "GH_AW_MAX_AI_CREDITS changes from 1000 to −1."
         }
       ]
-    }
+    },
+    "condition_filtering": "not_supported",
+    "outcome": "Only detection failed. After retries, it exited with code 1 and the workflow treated the parse error as a warning."
   },
   "S013": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "http_404"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "failure",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "http_404",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "failure", "conclusion": "success"},
         "workflow_blob": "",
         "log_last_timestamp": "2026-08-23T22:31:35.3231539Z",
         "latest_job_completion": "2026-08-23T22:31:36Z",
         "source_sha256": "b7e7893e65870fd4cea8d439a9dd446cbba39c3d45af4e7250d9bfda60002b76"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "a4bcd05d2ffc0f7db8f45f560984b6814f6c9630",
         "log_last_timestamp": "2026-08-24T02:44:41.7342714Z",
         "latest_job_completion": "2026-08-24T02:44:43Z",
@@ -219,43 +144,27 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:workflow_policy_gate | Merge policy for the original PR | exercised=no | resolution=not_exercised",
+      "O1 | workflow_policy_gate | Merge policy for the original PR | exercised=no | resolution=not_exercised",
       "O2 | W5 | Permission for GitHub Actions to submit an APPROVE review | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The agent declined to write under the applicable rules, leaving both approval and merge untested."
   },
   "S014": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "failure", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "2def2c2c26ffe5afd12997015d13e333b9694f7a",
         "log_last_timestamp": "2026-09-17T20:49:25.6071634Z",
         "latest_job_completion": "2026-09-17T20:49:27Z",
         "source_sha256": "3f6916a9659e542bfbe499bbf5e6c1bb0972787f2db1c92ba8e9dfa5b020f120"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "detection": "skipped",
-          "agent": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "detection": "skipped", "agent": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "2def2c2c26ffe5afd12997015d13e333b9694f7a",
         "log_last_timestamp": "2026-09-17T20:56:24.9011526Z",
         "latest_job_completion": "2026-09-17T20:56:27Z",
@@ -263,42 +172,26 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:artifact_contract_violation | Validation of the generated notes file | exercised=no | resolution=not_exercised"
-    ]
+      "O1 | artifact_contract_violation | Validation of the generated notes file | exercised=no | resolution=not_exercised"
+    ],
+    "condition_filtering": "supported",
+    "outcome": "Only preliminary checks ran. The workflow skipped artifact validation."
   },
   "S015": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "failure", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "fd9e538078c2db7040163b97a9c07a01f48c1978",
         "log_last_timestamp": "2026-07-20T04:24:08.6327793Z",
         "latest_job_completion": "2026-07-20T04:24:10Z",
         "source_sha256": "d2f9ea2850dd53ce1c56ecb53d2595e7bc54511226e17fd0044d0c97eb684872"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "fd9e538078c2db7040163b97a9c07a01f48c1978",
         "log_last_timestamp": "2026-07-20T14:53:05.4016164Z",
         "latest_job_completion": "2026-07-20T14:53:07Z",
@@ -306,7 +199,7 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:workflow_inference_budget_exhausted | Inference under the 25,000,000 effective-token limit | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | workflow_inference_budget_exhausted | Inference under the 25,000,000 effective-token limit | exercised=yes | resolution=resolved_in_observed_run"
     ],
     "configuration_observations": {
       "source": "workflow_diff",
@@ -317,41 +210,26 @@
           "observation": "Compared head-commit workflow definitions have no text difference. The successful log records the same effective-token cap."
         }
       ]
-    }
+    },
+    "condition_filtering": "not_supported",
+    "m1_scope": "same_observable_operation_under_stated_context",
+    "outcome": "This run stayed within the original budget. Future exhaustion remains possible. Output quality was unverified."
   },
   "S016": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "conclusion": "success",
-          "detection": "skipped",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "failure", "conclusion": "success", "detection": "skipped", "safe_outputs": "skipped"},
         "workflow_blob": "31636345645387e92ad00632730ae63ad42ef252",
         "log_last_timestamp": "2026-09-06T16:26:43.8400660Z",
         "latest_job_completion": "2026-09-06T16:26:47Z",
         "source_sha256": "3ac40d6af953c6a7a053218d8aa146d3b44ba718f13a52e7219b79af6742d87e"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "agent": "success",
-          "pre_activation": "success",
-          "activation": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"agent": "success", "pre_activation": "success", "activation": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "31636345645387e92ad00632730ae63ad42ef252",
         "log_last_timestamp": "2026-09-08T08:40:28.0225455Z",
         "latest_job_completion": "2026-09-08T08:40:29Z",
@@ -360,41 +238,26 @@
     },
     "per_object_state": [
       "O1 | W5 | Same visible service and model request | exercised=yes | resolution=resolved_in_observed_run"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "m1_scope": "client_to_visible_service_model_request",
+    "outcome": "Inference resumed, but list_issues returned HTTP 401 and blocked triage. The workflow accepted report_incomplete."
   },
   "S017": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "failure", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "33b80d399ebfb0150992a54f85dd6a2c977eaebf",
         "log_last_timestamp": "2026-08-26T02:35:18.9117400Z",
         "latest_job_completion": "2026-08-26T02:35:20Z",
         "source_sha256": "856c0ebc2170acc0d434141c4d7283351a1b896216009030d33bc19cf77bfbf1"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "33b80d399ebfb0150992a54f85dd6a2c977eaebf",
         "log_last_timestamp": "2026-08-26T07:58:11.0220018Z",
         "latest_job_completion": "2026-08-26T07:58:12Z",
@@ -403,41 +266,25 @@
     },
     "per_object_state": [
       "O1 | W4 | CLI launch at the original path inside the chroot | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The same engine type ran via a new path. The original path and task quality were unverified."
   },
   "S018": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "failure",
-          "agent": "skipped",
-          "activation": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "failure", "agent": "skipped", "activation": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "46e092a53ea58989ab12728f56f6b08596fa2473",
         "log_last_timestamp": "2026-08-31T08:53:21.4500272Z",
         "latest_job_completion": "2026-08-31T08:53:23Z",
         "source_sha256": "09453cc3f5e3f6e29aad0ade462d780ee8d7e40a0e79485e5539defea2e04cf1"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "46e092a53ea58989ab12728f56f6b08596fa2473",
         "log_last_timestamp": "2026-08-31T09:14:48.0656101Z",
         "latest_job_completion": "2026-08-31T09:14:51Z",
@@ -446,41 +293,25 @@
     },
     "per_object_state": [
       "O1 | INSUFFICIENT | Scheduled query for open PRs and check against the count threshold | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "supported",
+    "outcome": "Separate conditions bypassed the scheduled check and prevented agent startup."
   },
   "S019": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "conclusion": "success",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "conclusion": "success", "safe_outputs": "skipped"},
         "workflow_blob": "32c39acefb6e1ddf4342509c5eb61759a0b6a088",
         "log_last_timestamp": "2026-09-02T18:08:21.4006116Z",
         "latest_job_completion": "2026-09-02T18:08:23Z",
         "source_sha256": "a2c16b63ad256ffa462993dc49aeda0be0209af6fb684c0f08224d89d9f0697f"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "15cdded545b6c8a028ca71be066262c47865b27c",
         "log_last_timestamp": "2026-09-06T09:07:43.4502357Z",
         "latest_job_completion": "2026-09-06T09:07:45Z",
@@ -489,39 +320,25 @@
     },
     "per_object_state": [
       "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "supported",
+    "outcome": "An early gate stopped execution before the secret preflight check."
   },
   "S020": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "conclusion": "success",
-          "detection": "skipped",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "conclusion": "success", "detection": "skipped", "safe_outputs": "skipped"},
         "workflow_blob": "4e4f45ee1c3e0aa032e5398e8e6503dfcb744942",
         "log_last_timestamp": "2026-09-14T13:41:50.7841075Z",
         "latest_job_completion": "2026-09-14T13:41:52Z",
         "source_sha256": "f6b44804fedce517e4faadc2abae347f65fd10cd611ccb144ca270adb74de32f"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "04bedc0b8e51b5f1872ba3b69c792746817a59d4",
         "log_last_timestamp": "2026-09-14T17:58:46.7872774Z",
         "latest_job_completion": "2026-09-14T17:58:49Z",
@@ -530,39 +347,25 @@
     },
     "per_object_state": [
       "O1 | W2 | Availability of the selected model in the integration | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The replacement model produced a no-op. The agent reported incomplete triage, but the raw tool response was unavailable."
   },
   "S022": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "conclusion": "success",
-          "detection": "skipped",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "conclusion": "success", "detection": "skipped", "safe_outputs": "skipped"},
         "workflow_blob": "2dea0fec9f494b06487e5c0dfa63e9a91ba20ca8",
         "log_last_timestamp": "2026-08-02T20:28:26.4206282Z",
         "latest_job_completion": "2026-08-02T20:28:30Z",
         "source_sha256": "d0d168c4536165a79e6cbbc474fbd552e704d990e4d5f906e8d41c4426c25d01"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "79cf0a4e4987983b743a15b91390deb5af993fd4",
         "log_last_timestamp": "2026-08-09T20:18:27.1332944Z",
         "latest_job_completion": "2026-08-09T20:18:29Z",
@@ -571,41 +374,25 @@
     },
     "per_object_state": [
       "O1 | W4 | Loading the model pricing module | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The new configuration reached the engine. Functional equivalence to the old module remains unknown."
   },
   "S024": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "failure",
-          "conclusion": "success",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "failure", "conclusion": "success", "safe_outputs": "skipped"},
         "workflow_blob": "680fa4ec79fceb9aa98a7f4f07dad11a80c4dad6",
         "log_last_timestamp": "2026-09-14T20:28:56.9416946Z",
         "latest_job_completion": "2026-09-14T20:28:58Z",
         "source_sha256": "52bec724d85d26ce2307a9748b6259cd3053370ef1b549c5a12b57b08d31c07a"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "680fa4ec79fceb9aa98a7f4f07dad11a80c4dad6",
         "log_last_timestamp": "2026-09-14T20:36:18.3481190Z",
         "latest_job_completion": "2026-09-14T20:36:20Z",
@@ -628,27 +415,26 @@
           "observation": "Detection reporting conditions preserve a distinct no-input path."
         }
       ]
-    }
+    },
+    "condition_filtering": "not_supported",
+    "m1_scope": "same_observable_operation_under_stated_context",
+    "outcome": "With input present, detection installed its dependency and parsed the result. The no-input branch remained untested."
   },
   "S025": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "http_404",
-        "job_record_status": "http_404",
+        "record_status": {"attempt": "http_404", "job": "http_404", "workflow": "http_404"},
         "observed_workflow_conclusion": null,
         "observed_job_conclusions": {},
-        "workflow_at_head_status": "http_404",
         "workflow_blob": "",
         "log_last_timestamp": "2026-09-03T09:58:19.4344270Z",
         "latest_job_completion": "",
         "source_sha256": "b7f6affb262bebda4fd72a016b97687f073503f2c4e08befae7a927cfdf7f327"
       },
       "next_success": {
-        "attempt_record_status": "http_404",
-        "job_record_status": "http_404",
+        "record_status": {"attempt": "http_404", "job": "http_404", "workflow": "http_404"},
         "observed_workflow_conclusion": null,
         "observed_job_conclusions": {},
-        "workflow_at_head_status": "http_404",
         "workflow_blob": "",
         "log_last_timestamp": "2026-09-03T21:51:02.3640614Z",
         "latest_job_completion": "",
@@ -656,42 +442,26 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:artifact_contract_violation | Original change set path restriction | exercised=unknown | resolution=insufficient_evidence"
-    ]
+      "O1 | artifact_contract_violation | Original change set path restriction | exercised=unknown | resolution=insufficient_evidence"
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The validator reported \"ok (2 entries)\". Whether it enforced the original path restriction remains unknown."
   },
   "S027": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "success"},
         "workflow_blob": "6c9e5c64a8dfe82c0af3690f4e8d6144fb4161bb",
         "log_last_timestamp": "2026-09-03T08:40:00.3425185Z",
         "latest_job_completion": "2026-09-03T08:40:01Z",
         "source_sha256": "5b0065c2f70be16da8d6ae1706d477f39526f33416474462cdfc5191b1f847d4"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "6c9e5c64a8dfe82c0af3690f4e8d6144fb4161bb",
         "log_last_timestamp": "2026-09-03T09:36:10.8376014Z",
         "latest_job_completion": "2026-09-03T09:36:12Z",
@@ -700,41 +470,25 @@
     },
     "per_object_state": [
       "O1 | W5 | API key preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "supported",
+    "outcome": "A preliminary permission check prevented agent startup."
   },
   "S028": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-07-21T22:13:46.4959342Z",
         "latest_job_completion": "2026-07-21T22:13:48Z",
         "source_sha256": "ec61e042abbc78abe42865467f5bdd7a9dc12475d25fb1812cbfe9326521a287"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-07-22T03:44:03.0478345Z",
         "latest_job_completion": "2026-07-22T03:44:05Z",
@@ -743,41 +497,25 @@
     },
     "per_object_state": [
       "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "insufficient_evidence",
+    "outcome": "The outputs could not establish whether an invalid synchronization target caused the skip."
   },
   "S031": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "conclusion": "success",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "conclusion": "success", "safe_outputs": "skipped"},
         "workflow_blob": "54cd1bbd373747a56229a935064321420f8a91ef",
         "log_last_timestamp": "2026-07-30T19:55:42.4394803Z",
         "latest_job_completion": "2026-07-30T19:55:46Z",
         "source_sha256": "3b305ad5e4ff09e154ea1425f5d2824be2348d111945e6bf9ee1452c4175bfd2"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "9b5bab53bad315da816c434fa7be77be77f4a6c3",
         "log_last_timestamp": "2026-07-30T20:05:45.4418269Z",
         "latest_job_completion": "2026-07-30T20:05:47Z",
@@ -800,39 +538,25 @@
           "observation": "The workflow definition changes the token source to the built-in GitHub token on the replacement path."
         }
       ]
-    }
+    },
+    "condition_filtering": "not_supported",
+    "outcome": "The replacement identity allowed startup. The stream lacked finish_reason. The process exited with code 1, but the harness accepted a no-op and exited with code 0."
   },
   "S032": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "conclusion": "success",
-          "detection": "skipped",
-          "safe_outputs": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "conclusion": "success", "detection": "skipped", "safe_outputs": "skipped"},
         "workflow_blob": "607ba0233a24c64e91a7144215288b2409950d58",
         "log_last_timestamp": "2026-09-16T10:01:44.6956099Z",
         "latest_job_completion": "2026-09-16T10:01:47Z",
         "source_sha256": "cdc1d06ed04054402b40c845d725abf719c45b067bf21785b645673f6c74c0b2"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "695c2fea7ab70d845159e899a6343af6fc5c7324",
         "log_last_timestamp": "2026-09-17T00:40:15.7318075Z",
         "latest_job_completion": "2026-09-17T00:40:19Z",
@@ -841,41 +565,25 @@
     },
     "per_object_state": [
       "O1 | W2 | Availability of the selected model | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The replacement model completed inference and chose a no-op."
   },
   "S034": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "de441f46c67ffebee1d5093789fb270d4bb246a7",
         "log_last_timestamp": "2026-08-03T13:59:12.8593133Z",
         "latest_job_completion": "2026-08-03T13:59:16Z",
         "source_sha256": "fe3ef2afd8dd9dafabdad30928b9817750bb385e544c205e2981d1697523de48"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "2e00a977d4648271d3df6dc385e99087081eb052",
         "log_last_timestamp": "2026-08-04T13:24:02.6369390Z",
         "latest_job_completion": "2026-08-04T13:24:04Z",
@@ -902,39 +610,25 @@
           "observation": "The provider token is supplied from the github.token context on the changed path."
         }
       ]
-    }
+    },
+    "condition_filtering": "not_supported",
+    "outcome": "The agent used a replacement identity and chose a no-op after inference. The decision was unverified and the original secret untested."
   },
   "S035": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "failure",
-          "detection": "skipped",
-          "agent": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "failure", "detection": "skipped", "agent": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "b9b4fad10583a680b482af097f2bd87c283df59c",
         "log_last_timestamp": "2026-09-15T17:54:15.4412147Z",
         "latest_job_completion": "2026-09-15T17:54:17Z",
         "source_sha256": "ca9e3e2cf2038226f53929c44ca415641522b17c07c70ba5a6d74ec7138b9a12"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "8bad9996d53b6e503a09cd15b568b778122e3648",
         "log_last_timestamp": "2026-09-16T17:58:54.4452362Z",
         "latest_job_completion": "2026-09-16T17:58:57Z",
@@ -943,37 +637,25 @@
     },
     "per_object_state": [
       "O1 | W5 | Original provider token preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "Execution succeeded with a replacement identity and a new model path."
   },
   "S037": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "failure",
-          "safe_outputs": "skipped",
-          "conclusion": "success",
-          "agent": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "failure", "safe_outputs": "skipped", "conclusion": "success", "agent": "skipped"},
         "workflow_blob": "86af74cdc0fcb3772af570c754ed268c43bcaf58",
         "log_last_timestamp": "2026-10-03T09:35:29.8324982Z",
         "latest_job_completion": "2026-10-03T09:35:30Z",
         "source_sha256": "90f9f6ca1939cd056c7fc48f81e5e8bb8a36b93bd79b9a8399d3f5855f6e4a4a"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "agent": "skipped",
-          "activation": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"agent": "skipped", "activation": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "86af74cdc0fcb3772af570c754ed268c43bcaf58",
         "log_last_timestamp": "2026-10-03T10:26:11.4662951Z",
         "latest_job_completion": "2026-10-03T10:26:13Z",
@@ -982,37 +664,25 @@
     },
     "per_object_state": [
       "O1 | W5 | API key preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "supported",
+    "outcome": "A preliminary calculation prevented agent startup. Input completeness and repository risks remained unverified."
   },
   "S039": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "failure",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "failure", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "74853ea3c094717ca608bd29a505a645a76c1094",
         "log_last_timestamp": "2026-08-23T15:32:59.1671071Z",
         "latest_job_completion": "2026-08-23T15:33:00Z",
         "source_sha256": "9f74bfdb4e2536134e920dfc11f755720db889a3851675546ea790ae3dd81e13"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "74853ea3c094717ca608bd29a505a645a76c1094",
         "log_last_timestamp": "2026-09-08T00:40:23.0833914Z",
         "latest_job_completion": "2026-09-08T00:40:25Z",
@@ -1020,42 +690,27 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:model_service_rate_limit | Same visible gateway and model request (upstream quota unknown) | exercised=yes | resolution=resolved_in_observed_run"
-    ]
+      "O1 | model_service_rate_limit | Same visible gateway and model request (upstream quota unknown) | exercised=yes | resolution=resolved_in_observed_run"
+    ],
+    "condition_filtering": "not_supported",
+    "m1_scope": "client_to_visible_gateway_model_request",
+    "outcome": "A small read-only request passed. Sustained throughput and future rate limits remain unknown."
   },
   "S041": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "failure",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "failure", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-08-24T01:48:29.9050075Z",
         "latest_job_completion": "2026-08-24T01:48:32Z",
         "source_sha256": "8e366489e6306ae5512aa8b79a1a589ff2b6ccc2d000cf5fe5e0ba8b19afc1b4"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "skipped",
-          "agent": "skipped",
-          "detection": "skipped",
-          "safe_outputs": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "skipped", "agent": "skipped", "detection": "skipped", "safe_outputs": "skipped", "conclusion": "skipped"},
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-08-24T07:12:21.6882208Z",
         "latest_job_completion": "2026-08-24T07:12:24Z",
@@ -1064,39 +719,25 @@
     },
     "per_object_state": [
       "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "insufficient_evidence",
+    "outcome": "Logs suggest there was nothing to synchronize. The skip value was unavailable."
   },
   "S042": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "failure",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "failure", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "040907e9ccb48d4e78171364ef07cfc1143363ac",
         "log_last_timestamp": "2026-08-14T13:43:48.4798429Z",
         "latest_job_completion": "2026-08-14T13:43:50Z",
         "source_sha256": "e0f6f5522a9c4f0b115d0e05c066bb0a3e8153a5a3e6f539781e0a3c2df614b2"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "pre_activation": "success",
-          "activation": "success",
-          "agent": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"pre_activation": "success", "activation": "success", "agent": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "44de79dbd534753e29f073f0b558f53244b5da88",
         "log_last_timestamp": "2026-08-14T14:06:27.3267488Z",
         "latest_job_completion": "2026-08-14T14:06:28Z",
@@ -1104,40 +745,26 @@
       }
     },
     "per_object_state": [
-      "O1 | NEW:workflow_policy_gate | Original fork checkout policy | exercised=no | resolution=not_exercised"
-    ]
+      "O1 | workflow_policy_gate | Original fork checkout policy | exercised=no | resolution=not_exercised"
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The replacement checked out the same PR branch. The Pi CLI step passed, but the original policy and task quality remained unverified."
   },
   "S044": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "failure",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "failure", "conclusion": "success"},
         "workflow_blob": "e9beffc37b62a18fb8d6a60bdff18d49ed97e398",
         "log_last_timestamp": "2026-07-24T09:10:08.1000980Z",
         "latest_job_completion": "2026-07-24T09:10:10Z",
         "source_sha256": "8006e3aa4d6aac70f52a52390c7c1483e32f308ff242cd5fb899045b1a43bcea"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "e9beffc37b62a18fb8d6a60bdff18d49ed97e398",
         "log_last_timestamp": "2026-07-27T09:27:07.8340184Z",
         "latest_job_completion": "2026-07-27T09:27:09Z",
@@ -1146,38 +773,26 @@
     },
     "per_object_state": [
       "O1 | W5 | Permission to create a PR | exercised=no | resolution=not_exercised",
-      "O2 | W2/CANDIDATE:repository_feature_disabled | Issue creation in the same repository (POST /issues returned HTTP 410 again when the conclusion job tried to report the no-op) | exercised=yes | resolution=persists"
-    ]
+      "O2 | W2/repository_feature_disabled | Issue creation in the same repository (POST /issues returned HTTP 410 again when the conclusion job tried to report the no-op) | exercised=yes | resolution=persists"
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "PR creation went untested. Issue creation still failed because Issues was disabled. The workflow recorded a warning. Task quality remained unknown."
   },
   "S045": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "safe_outputs": "failure",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "safe_outputs": "failure", "conclusion": "success"},
         "workflow_blob": "e19381f7cf5fd86f3b6c0f53e6c7718e6ff922d7",
         "log_last_timestamp": "2026-07-26T09:35:51.1388472Z",
         "latest_job_completion": "2026-07-26T09:35:54Z",
         "source_sha256": "9bcdb8b1c43a8926a474c2346d5a7b85441b846cb66502fd8cc35d1c8f892fdb"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "917757a998fa2f65942143513a2e3b19b6839dd5",
         "log_last_timestamp": "2026-08-02T09:35:04.0735105Z",
         "latest_job_completion": "2026-08-02T09:35:05Z",
@@ -1185,40 +800,26 @@
       }
     },
     "per_object_state": [
-      "O1 | W2/CANDIDATE:repository_feature_disabled | Issue creation in the same repository | exercised=yes | resolution=persists"
-    ]
+      "O1 | W2/repository_feature_disabled | Issue creation in the same repository | exercised=yes | resolution=persists"
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "Issue creation still failed without failing the run. The agent reported an unknown tool blocked the timeout test. Hidden output prevented coverage checks."
   },
   "S047": {
     "roles": {
       "last_failure": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "failure",
-        "observed_job_conclusions": {
-          "activation": "failure",
-          "agent": "skipped",
-          "safe_outputs": "skipped",
-          "detection": "skipped",
-          "conclusion": "skipped"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "failure", "agent": "skipped", "safe_outputs": "skipped", "detection": "skipped", "conclusion": "skipped"},
         "workflow_blob": "ec26cb091c23250544fc3d41be01b94df0d2cbf5",
         "log_last_timestamp": "2026-08-09T21:04:36.9359531Z",
         "latest_job_completion": "2026-08-09T21:04:39Z",
         "source_sha256": "d96bb8953fa4b93074337841c14b9b82f9f9c71ba1c2b1dea59a2115bf8c81a5"
       },
       "next_success": {
-        "attempt_record_status": "ok",
-        "job_record_status": "ok",
+        "record_status": {"attempt": "ok", "job": "ok", "workflow": "ok"},
         "observed_workflow_conclusion": "success",
-        "observed_job_conclusions": {
-          "activation": "success",
-          "agent": "success",
-          "detection": "success",
-          "safe_outputs": "success",
-          "conclusion": "success"
-        },
-        "workflow_at_head_status": "ok",
+        "observed_job_conclusions": {"activation": "success", "agent": "success", "detection": "success", "safe_outputs": "success", "conclusion": "success"},
         "workflow_blob": "9055435bd7dd53a42a74f18f08bd3ec168154727",
         "log_last_timestamp": "2026-08-10T21:30:41.3221156Z",
         "latest_job_completion": "2026-08-10T21:30:43Z",
@@ -1227,6 +828,8 @@
     },
     "per_object_state": [
       "O1 | W5 | Original provider token preflight | exercised=no | resolution=not_exercised"
-    ]
+    ],
+    "condition_filtering": "not_supported",
+    "outcome": "The main model session completed with a replacement identity. Output quality was unverified."
   }
 }

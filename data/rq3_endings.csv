@@ -1,29 +1,29 @@
-sample_id,next_success_run_id,next_success_final_attempt,final_agent_execution,final_failure_path_exercised,final_failure_resolution,final_condition_filtering,final_ending_path_codes,final_m2_subtypes,final_m4_subtypes,final_m1_comparability_scope,final_process_exit_status,final_task_problem_status,final_functional_outcome,last_failure_execution_evidence_after_window,next_success_execution_evidence_after_window
-S001,32532383304,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,exit_0,No unresolved main-session error was evident. Output quality was unverified.,The alternative Copilot entry point worked.,False,False
-S002,35407303820,1,executed_successfully,yes,resolved_in_observed_run,not_supported,M1,,,client_to_visible_service_model_request,exit_0,A persistence warning in the auxiliary reflect step did not establish a main inference failure.,The model generated output and finished normally.,False,False
-S006,34443808313,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,exit_0,The agent chose a no-op after execution.,The replacement model ran successfully. Availability of the previous model remains unknown.,False,False
-S010,30246420757,1,executed_successfully,no,not_exercised,not_supported,M2;M4,M2c,M4b,,exit_0,Only the auxiliary detection process failed.,Detection exited with code 1 after exhausting retries. The workflow treated the parse failure as a warning and succeeded.,False,False
-S013,32683826558,1,executed_successfully,no,not_exercised,not_supported,M2,M2d,,,exit_0,The agent decided against writing under the applicable rules.,The agent neither approved nor merged the PR. Neither operation was retested.,False,False
-S014,35273726119,1,not_executed,no,not_exercised,supported,M3,,,,not_started,not_applicable,Only preliminary checks ran. The workflow skipped artifact validation.,False,False
-S015,29751445176,1,executed_successfully,yes,resolved_in_observed_run,not_supported,M1,,,same_observable_operation_under_stated_context,exit_0,No independent assessment of output quality.,Inference stayed within the original budget on this run. Future exhaustion remains possible.,False,False
-S016,34151287423,2,executed_with_problem,yes,resolved_in_observed_run,not_supported,M1;M4,,M4b,client_to_visible_service_model_request,exit_0,Observed blockage. The list_issues tool returned HTTP 401.,"Model inference resumed, but repository access and triage remained blocked. The workflow accepted report_incomplete.",False,False
-S017,32944819954,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,exit_0,Task quality was unverified.,The same type of engine started and finished via a new path. The old path remains untested.,False,False
-S018,33376652158,1,not_executed,no,not_exercised,supported,M2;M3,M2d,,,not_started,not_applicable,One condition bypassed the scheduled check. Another prevented the agent from starting.,False,False
-S019,34023745416,1,not_executed,no,not_exercised,supported,M3,,,,not_started,not_applicable,An early gate stopped the workflow before the secret preflight check.,False,False
-S020,34877547389,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,exit_0,The agent reported a blockage. The raw tool response was unavailable.,"The replacement model produced a recorded no-op. The agent reported incomplete triage, but the exact cause remains unverified.",False,False
-S022,31333757048,1,executed_successfully,no,not_exercised,not_supported,M2,M2c,,,exit_0,The main process finished normally.,The new configuration reached the main engine. Whether it replaced the old module's functionality is unknown.,False,False
-S024,34893197666,1,executed_successfully,yes,resolved_in_observed_run,not_supported,M1,,,same_observable_operation_under_stated_context,exit_0,Detection completed normally for this input. Other inputs remain untested.,"The agent ran. With input available, the detection step installed its dependency and parsed the result.",False,False
-S025,33809572445,1,executed_successfully,unknown,insufficient_evidence,not_supported,UNDETERMINED,,,,exit_0,The original validation rules could not be compared.,"The current validator reported ""ok (2 entries)"". Whether it enforced the original path restriction is unknown.",False,False
-S027,33739743604,1,not_executed,no,not_exercised,supported,M3,,,,not_started,not_applicable,A preliminary permission check prevented agent execution.,False,False
-S028,29886764917,1,not_executed,no,not_exercised,insufficient_evidence,UNDETERMINED,,,,not_started,not_applicable,An invalid synchronization target is plausible. The available outputs do not establish the control flow.,False,False
-S031,30577251349,1,executed_with_problem,no,not_exercised,not_supported,M2;M4,M2b;M2c,M4b,,exit_1,Observed execution error. The model stream lacked finish_reason.,"The replacement identity allowed the session to start. The process exited with code 1, but the harness accepted a no-op and exited with code 0.",False,False
-S032,35167211356,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,exit_0,The no-op followed execution.,The replacement model completed inference and chose a no-op.,False,False
-S034,30913267224,1,executed_successfully,no,not_exercised,not_supported,M2,M2b;M2c,,,exit_0,The decision was not independently validated.,The agent used a replacement identity and chose a no-op after inference. The original secret remained untested.,False,False
-S035,35131019989,1,executed_successfully,no,not_exercised,not_supported,M2,M2b;M2c,,,exit_0,The main process finished normally.,Execution succeeded with a replacement identity and a new model path.,False,False
-S037,33504491025,1,not_executed,no,not_exercised,supported,M3,,,,not_started,not_applicable,A preliminary calculation prevented agent execution. Input completeness and the absence of repository risks remain unverified.,True,True
-S039,34173921856,1,executed_successfully,yes,resolved_in_observed_run,not_supported,M1,,,client_to_visible_gateway_model_request,exit_0,Evidence covers only a small connectivity check.,The read-only request succeeded. Sustained throughput and permanent removal of the rate limit remain unknown.,False,False
-S041,32700455499,1,not_executed,no,not_exercised,insufficient_evidence,UNDETERMINED,,,,not_started,not_applicable,The logs suggest there was nothing to synchronize. The skip value was unavailable.,False,False
-S042,31807199950,1,executed_successfully,no,not_exercised,not_supported,M2,M2a,,,unknown,The Pi session ended and the Execute Pi CLI step succeeded. Task quality was unassessed.,The replacement checked out the same PR branch. The original policy was not retested.,False,False
-S044,30253409242,1,executed_successfully,partial,persists,not_supported,M2;M4,M2d,M4a,,exit_0,An auxiliary reporting action failed. Main task quality remains unknown.,"The PR operation was not retested. Issue creation still failed because Issues was disabled, but the workflow only issued a warning.",False,False
-S045,30740192987,1,executed_successfully,yes,persists,not_supported,M2;M4,M2d,M4a,,exit_0,"The agent reported that an unknown tool prevented the timeout test. The archived log hid the raw test output, so coverage remains unverified.",Issue creation in the same repository still failed without failing the run.,False,False
-S047,31433523514,1,executed_successfully,no,not_exercised,not_supported,M2,M2b;M2c,,,exit_0,Output quality was unverified.,The replacement identity allowed the main model session to start and finish normally.,False,False
+sample_id,success_run_id,success_attempt,agent_execution,operation_exercised,operation_state,ending_modes,m2_subtypes,m4_subtypes,process_exit,failure_after_window,success_after_window
+S001,32532383304,1,executed_successfully,no,not_exercised,M2,M2a,,exit_0,False,False
+S002,35407303820,1,executed_successfully,yes,resolved_in_observed_run,M1,,,exit_0,False,False
+S006,34443808313,1,executed_successfully,no,not_exercised,M2,M2a,,exit_0,False,False
+S010,30246420757,1,executed_successfully,no,not_exercised,M2;M4,M2c,M4b,exit_0,False,False
+S013,32683826558,1,executed_successfully,no,not_exercised,M2,M2d,,exit_0,False,False
+S014,35273726119,1,not_executed,no,not_exercised,M3,,,not_started,False,False
+S015,29751445176,1,executed_successfully,yes,resolved_in_observed_run,M1,,,exit_0,False,False
+S016,34151287423,2,executed_with_problem,yes,resolved_in_observed_run,M1;M4,,M4b,exit_0,False,False
+S017,32944819954,1,executed_successfully,no,not_exercised,M2,M2a,,exit_0,False,False
+S018,33376652158,1,not_executed,no,not_exercised,M2;M3,M2d,,not_started,False,False
+S019,34023745416,1,not_executed,no,not_exercised,M3,,,not_started,False,False
+S020,34877547389,1,executed_successfully,no,not_exercised,M2,M2a,,exit_0,False,False
+S022,31333757048,1,executed_successfully,no,not_exercised,M2,M2c,,exit_0,False,False
+S024,34893197666,1,executed_successfully,yes,resolved_in_observed_run,M1,,,exit_0,False,False
+S025,33809572445,1,executed_successfully,unknown,insufficient_evidence,UNDETERMINED,,,exit_0,False,False
+S027,33739743604,1,not_executed,no,not_exercised,M3,,,not_started,False,False
+S028,29886764917,1,not_executed,no,not_exercised,UNDETERMINED,,,not_started,False,False
+S031,30577251349,1,executed_with_problem,no,not_exercised,M2;M4,M2b;M2c,M4b,exit_1,False,False
+S032,35167211356,1,executed_successfully,no,not_exercised,M2,M2a,,exit_0,False,False
+S034,30913267224,1,executed_successfully,no,not_exercised,M2,M2b;M2c,,exit_0,False,False
+S035,35131019989,1,executed_successfully,no,not_exercised,M2,M2b;M2c,,exit_0,False,False
+S037,33504491025,1,not_executed,no,not_exercised,M3,,,not_started,True,True
+S039,34173921856,1,executed_successfully,yes,resolved_in_observed_run,M1,,,exit_0,False,False
+S041,32700455499,1,not_executed,no,not_exercised,UNDETERMINED,,,not_started,False,False
+S042,31807199950,1,executed_successfully,no,not_exercised,M2,M2a,,unknown,False,False
+S044,30253409242,1,executed_successfully,partial,persists,M2;M4,M2d,M4a,exit_0,False,False
+S045,30740192987,1,executed_successfully,yes,persists,M2;M4,M2d,M4a,exit_0,False,False
+S047,31433523514,1,executed_successfully,no,not_exercised,M2,M2b;M2c,,exit_0,False,False

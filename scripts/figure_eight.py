@@ -180,8 +180,8 @@ def render(root, output):
     for panel in CASES:
         case = panel["id"]
         ending=endings[case]
-        actual_ids = ending["next_success_run_id"] + "/" + ending["next_success_final_attempt"]
-        labels=tuple(ending[key] for key in ("final_failure_path_exercised","final_failure_resolution","final_ending_path_codes"))
+        actual_ids = ending["success_run_id"] + "/" + ending["success_attempt"]
+        labels=tuple(ending[key] for key in ("operation_exercised","operation_state","ending_modes"))
         job=recorded[case]["roles"]["next_success"]
         if (actual_ids!=panel["run"] or labels!=expected[case] or job["observed_workflow_conclusion"]!="success" or
                 job["observed_job_conclusions"].get(panel["job"].lower())!="success"):

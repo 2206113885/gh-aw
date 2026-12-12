@@ -15,10 +15,10 @@ STRATA = ["nonfork_has_success", "fork_has_success",
           "nonfork_always_failed", "fork_always_failed"]
 SHORT = dict(zip(STRATA, ["N-S", "F-S", "N-A", "F-A"]))
 NEW = [
-    "NEW:model_service_rate_limit",
-    "NEW:workflow_inference_budget_exhausted",
-    "NEW:artifact_contract_violation",
-    "NEW:workflow_policy_gate",
+    "model_service_rate_limit",
+    "workflow_inference_budget_exhausted",
+    "artifact_contract_violation",
+    "workflow_policy_gate",
 ]
 STATES = ["not_exercised", "resolved_in_observed_run", "persists", "insufficient_evidence"]
 AGENT = ["executed_successfully", "executed_with_problem", "not_executed"]
@@ -217,21 +217,21 @@ def summarize_rq3(choices, coded, endings, auxiliary):
         c=choices[i]
         last=coded[i]["late"]
         if c["actual_last_run"]!=c["late_run"] or (
-            str(c["success_run"]),str(c["success_attempt"])) != (r["next_success_run_id"],r["next_success_final_attempt"]):
+            str(c["success_run"]),str(c["success_attempt"])) != (r["success_run_id"],r["success_attempt"]):
             raise ValueError(f"Run or attempt identity mismatch in shared RQ2/RQ3 case {i}")
         r["relation"]=last["relation"]
         r["stratum"]=c["stratum"]
         r["boundary"]=c["boundary"]
         r["late_activation_w5"]=last["stage"]=="activation" and "W5" in last["categories"]
-        r["modes"]=labels(r["final_ending_path_codes"])
-        r["state"]=r["final_failure_resolution"]
-        r["agent"]=r["final_agent_execution"]
+        r["modes"]=labels(r["ending_modes"])
+        r["state"]=r["operation_state"]
+        r["agent"]=r["agent_execution"]
         r["outside_window"] = False
-        for side in ("last_failure", "next_success"):
+        for side, flag in (("last_failure", "failure_after_window"), ("next_success", "success_after_window")):
             role = auxiliary[i]["roles"][side]
             times = [role[k] for k in ("log_last_timestamp", "latest_job_completion") if role[k]]
             outside = any(datetime.fromisoformat(t) > datetime.fromisoformat(END) for t in times)
-            if str(outside) != r[f"{side}_execution_evidence_after_window"]:
+            if str(outside) != r[flag]:
                 raise ValueError(f"Execution-window status differs for {i} {side}")
             r["outside_window"] |= outside
     def summarize(subset):
@@ -247,18 +247,18 @@ def summarize_rq3(choices, coded, endings, auxiliary):
     untested=[r for r in same if r["state"]=="not_exercised"]
     activation=[r for r in endings if r["late_activation_w5"]]
     local=[r for r in endings if "M4" in r["modes"]]
-    records_by_role=[r for case in auxiliary.values() for r in case["roles"].values()]
+    statuses = [r["record_status"] for case in auxiliary.values() for r in case["roles"].values()]
     return summarize(endings)|dict(
         both_rq_identity_rows=len(endings), strata=Counter(r["stratum"] for r in endings),
         boundary=Counter(r["boundary"] for r in endings),
         same_relation=summarize(same),same_untested=summarize(untested),
         activation_w5=summarize(activation), activation_w5_all_same=sum(r["relation"]=="same_cause" for r in activation),
-        activation_w5_auth_replacement=sum({"M2b","M2c"} <= labels(r["final_m2_subtypes"]) for r in activation),
+        activation_w5_auth_replacement=sum({"M2b","M2c"} <= labels(r["m2_subtypes"]) for r in activation),
         m4_original_persistent=sum(r["state"]=="persists" for r in local),
         without_outside_window=summarize([r for r in endings if not r["outside_window"]]),
         outside_window_ids=[r["sample_id"] for r in endings if r["outside_window"]],
-        historic_job_run_records=sum(r["attempt_record_status"]=="ok" and r["job_record_status"]=="ok" for r in records_by_role),
-        historic_workflow_definitions=sum(r["workflow_at_head_status"]=="ok" for r in records_by_role),
+        historic_job_run_records=sum(s["attempt"] == s["job"] == "ok" for s in statuses),
+        historic_workflow_definitions=sum(s["workflow"] == "ok" for s in statuses),
         shared_last_failure_ids={r["sample_id"]:coded[r["sample_id"]]["late"]["run_id"] for r in endings},
     )
 

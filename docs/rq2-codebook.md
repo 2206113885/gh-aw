@@ -6,7 +6,9 @@ Require two or more failures with nonempty final-attempt logs per [CWF streak](a
 
 Compare only the earliest and latest logged failures. They are the actual endpoints when `early_position` is 1 and `late_position` equals `length` in the [streak table](../data/rq2_streaks.csv).
 
-Two coders independently assessed 100 pairs, including 12 pilot pairs. Compute Cohen’s κ from [pre-adjudication labels](../data/rq2_agreement_inputs.csv) for stage and exact unordered cause set per run, and relation per pair. Keep `NEW:run_policy_gate` and `NEW:workflow_admission_policy` distinct for agreement. Adjudication mapped them to `NEW:workflow_policy_gate`.
+Two coders independently assessed 100 pairs, including 12 pilot pairs. Compute Cohen’s κ from [independent labels](../data/rq2_agreement_inputs.csv) for stage and exact unordered cause set per run, and relation per pair. Keep `run_policy_gate` and `workflow_admission_policy` distinct for κ. Both map to `workflow_policy_gate` in the final labels.
+
+In `decision_source`, `agreed` indicates direct agreement. `adjudicated` includes pairs discussed even when the scored labels matched.
 
 ## Primary stage
 
@@ -53,15 +55,15 @@ Open coding informed by [Nourry et al.](https://doi.org/10.1145/3688842) added f
 
 | Code | Operational definition |
 | --- | --- |
-| `NEW:model_service_rate_limit` | The model service rejects a request under a rate or usage limit. |
-| `NEW:workflow_inference_budget_exhausted` | The workflow harness stops inference or retries at a token or call ceiling. |
-| `NEW:artifact_contract_violation` | A required artifact is absent or violates a contract enforced by its consumer. |
-| `NEW:workflow_policy_gate` | A workflow policy or safety check explicitly blocks an operation. |
+| `model_service_rate_limit` | The model service rejects a request under a rate or usage limit. |
+| `workflow_inference_budget_exhausted` | The workflow harness stops inference or retries at a token or call ceiling. |
+| `artifact_contract_violation` | A required artifact is absent or violates a contract enforced by its consumer. |
+| `workflow_policy_gate` | A workflow policy or safety check explicitly blocks an operation. |
 
 ## Decision rules
 
 - Missing credentials imply W5 unless evidence shows incorrect referencing or passing (W2). A missing executable alone cannot distinguish W2 from W4.
-- Use the W2 subtype `CANDIDATE:repository_feature_disabled` only for explicit feature disablement. An HTTP status alone is insufficient.
+- Use the W2 subtype `repository_feature_disabled` only for explicit feature disablement. An HTTP status alone is insufficient.
 - Identify the service or harness enforcing a limit. Distinguish workflow policies from platform permission denials (W5).
 - Use `INSUFFICIENT` for unknown causes. Separate independent causes with semicolons. Count each code once per run and once per streak containing it.
 
