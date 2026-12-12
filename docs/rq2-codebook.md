@@ -2,15 +2,15 @@
 
 ## Sampling and coding
 
-Select [CWF streaks](analysis-protocol.md) with at least two failures whose final attempts have nonempty log archives. Group streaks by repository type (fork or non-fork) and workflow history (at least one success or none in the window). In each of the four strata, draw 25 repositories without replacement, then randomly select one eligible streak per repository. [The sampling script](../scripts/qualitative.py) uses seed 42.
+Require two or more failures with nonempty final-attempt logs per [CWF streak](analysis-protocol.md). Cross fork status (N/F for non-fork/fork) with workflow history (S/A for any/no in-window success). In each stratum, [sample](../scripts/qualitative.py) 25 repositories without replacement and one random streak per repository using seed 42.
 
-Compare the **earliest and latest logged failures** (`early` and `late`). Check `early_position` and `late_position` in [the streak table](../data/rq2_streaks.csv) against 1 and `length` to identify actual endpoint pairs. The relation describes only the selected pair.
+Compare only the earliest and latest logged failures. They are the actual endpoints when `early_position` is 1 and `late_position` equals `length` in the [streak table](../data/rq2_streaks.csv).
 
-Two coders independently assessed both runs and then their relation. The 100 pairs include 12 pilot pairs. We compute Cohen’s κ from the [pre-adjudication labels](../data/rq2_agreement_inputs.csv) separately for primary stage (200 runs), exact unordered cause set (200 runs) and relation (100 pairs). Each original code has a distinct English label. For agreement, keep `NEW:run_policy_gate` and `NEW:workflow_admission_policy` separate. Only the adjudicated data use `NEW:workflow_policy_gate` for those observations. The streak table distinguishes agreement from adjudication in `decision_source`.
+Two coders independently assessed 100 pairs, including 12 pilot pairs. Compute Cohen’s κ from [pre-adjudication labels](../data/rq2_agreement_inputs.csv) for stage and exact unordered cause set per run, and relation per pair. Keep `NEW:run_policy_gate` and `NEW:workflow_admission_policy` distinct for agreement. Adjudication mapped them to `NEW:workflow_policy_gate`.
 
 ## Primary stage
 
-Read the failing job and step in context. Trace downstream errors back to the operation that blocked execution. A recovered error or a missing artifact after an upstream failure may be incidental. [Run records](../data/rq2_runs.csv) give the actual attempt, ZIP member and 1-based lines within that member.
+Trace the failure to the blocking step. Ignore recovered or consequential errors. In [run records](../data/rq2_runs.csv), `log_refs` groups 1-based lines by ZIP member, e.g. `3_agent.txt:1189,1205,1213,1245`. Semicolons separate members.
 
 | Stage | Where the failure originated |
 | --- | --- |
@@ -24,11 +24,11 @@ Read the failing job and step in context. Trace downstream errors back to the op
 | `custom_job` | Other user-defined job |
 | `unknown` | Logs cannot locate the stage |
 
-For example, rejection of an outdated compiled workflow during activation counts as `activation`. An output check can fail in `agent` even when inference succeeds.
+A version rejection during activation belongs to `activation`. Output checks within the agent job belong to `agent` even after successful inference.
 
 ## Causes
 
-We classify the failure mechanism separately from its stage. The table includes all 16 initial categories adapted from [Zheng et al.](https://doi.org/10.1145/3749371), including those absent from the sample.
+Code the mechanism separately from its stage. The initial 16 categories follow [Zheng et al.](https://doi.org/10.1145/3749371).
 
 | Code | Operational definition |
 | --- | --- |
@@ -49,7 +49,7 @@ We classify the failure mechanism separately from its stage. The table includes 
 | W7 | GitHub REST or GraphQL requests hit a rate limit. |
 | W8 | Git, branch, merge or tag operations fail. |
 
-Following the open coding approach of [Nourry et al.](https://doi.org/10.1145/3688842), we added four categories for mechanisms outside the initial scheme. The left column gives the exact values in the adjudicated CSV.
+Open coding informed by [Nourry et al.](https://doi.org/10.1145/3688842) added four categories.
 
 | Code | Operational definition |
 | --- | --- |
@@ -60,14 +60,14 @@ Following the open coding approach of [Nourry et al.](https://doi.org/10.1145/36
 
 ## Decision rules
 
-- Missing credentials default to W5. For credential failures, use W2 only if the workflow demonstrably references or passes credentials incorrectly. A missing executable alone cannot distinguish W2 from W4.
-- `CANDIDATE:repository_feature_disabled` is a W2 subtype. Require explicit evidence that a disabled repository feature prevented the operation. An HTTP status alone cannot establish the cause.
-- For rate limits, identify which service or harness enforced the limit. For policy checks, distinguish a workflow restriction from a platform permission denial (W5).
-- Use `INSUFFICIENT` when the evidence cannot establish a cause. Record multiple causes only for independent failures. Split codes on semicolons. Count a code once per run and once per sampled streak if either selected run carries it.
+- Missing credentials imply W5 unless evidence shows incorrect referencing or passing (W2). A missing executable alone cannot distinguish W2 from W4.
+- Use the W2 subtype `CANDIDATE:repository_feature_disabled` only for explicit feature disablement. An HTTP status alone is insufficient.
+- Identify the service or harness enforcing a limit. Distinguish workflow policies from platform permission denials (W5).
+- Use `INSUFFICIENT` for unknown causes. Separate independent causes with semicolons. Count each code once per run and once per streak containing it.
 
 ## Relation between failures
 
-Compare the affected object or operation and the observed mechanism. Matching categories, stages or messages alone cannot establish a shared cause. A pair may remain comparable even when a category is uncertain.
+Compare the affected object and mechanism. Matching categories, stages or messages alone are insufficient. Uncertain categories can still allow comparison.
 
 | Relation | Evidence required |
 | --- | --- |

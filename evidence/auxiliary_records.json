@@ -13,11 +13,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a35d29983e0cccd4715d47b0d6db77a331712d07",
         "workflow_blob": "8ece2a8605d37214e27d86e43b239e2d38e66187",
         "log_last_timestamp": "2026-08-21T21:40:05.9986121Z",
         "latest_job_completion": "2026-08-21T21:40:08Z",
-        "execution_after_window": false,
         "source_sha256": "a556ea2601888224bdb88146452989c901182ec8cdcb87948204784543c8010c"
       },
       "next_success": {
@@ -32,16 +30,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "6f24977e22c7c73a4f4ce9628a08bda132707096",
         "workflow_blob": "049ebe68f69c679870a3ce4788cab25379b4429b",
         "log_last_timestamp": "2026-08-21T22:21:43.4771973Z",
         "latest_job_completion": "2026-08-21T22:21:45Z",
-        "execution_after_window": false,
         "source_sha256": "6816aa47bc90bf9843c3fcc5aadcb1951cce231ebc23f13eecfdbdad22bae204"
       }
     },
     "per_object_state": [
-      "O1 | W4 | Availability and launch of /usr/local/bin/copilot inside the chroot | exercised=no | resolution=not_exercised"
+      "O1 | W4 | CLI launch at the original path inside the chroot | exercised=no | resolution=not_exercised"
     ]
   },
   "S002": {
@@ -59,11 +55,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "916d7dc62e063ba6342493e44fc55389d42d5120",
         "workflow_blob": "7e82ea7cff96d6e08a230a6e01c035375728c10b",
         "log_last_timestamp": "2026-09-18T23:28:48.8455394Z",
         "latest_job_completion": "2026-09-18T23:28:50Z",
-        "execution_after_window": false,
         "source_sha256": "aa6b994d34047a996dad8099cbd4e9eaade55b6da8dac917f1d73563cea7b23a"
       },
       "next_success": {
@@ -79,16 +73,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "916d7dc62e063ba6342493e44fc55389d42d5120",
         "workflow_blob": "7e82ea7cff96d6e08a230a6e01c035375728c10b",
         "log_last_timestamp": "2026-09-19T00:00:30.9582289Z",
         "latest_job_completion": "2026-09-19T00:00:32Z",
-        "execution_after_window": false,
         "source_sha256": "e887e734d8ddeb2573f8f7b6aefb51018d972e12cc2ae036d6d248837e002b22"
       }
     },
     "per_object_state": [
-      "O1 | W5 | gpt-5.6-sol inference request to api.githubcopilot.com via the local Copilot provider proxy (visible service request only) | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | W5 | Same visible service and model request | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S006": {
@@ -105,11 +97,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a63631f55cad707839c15e6b5037083175f84705",
         "workflow_blob": "465452023546b85dfc5802f13b358e218bc6626d",
         "log_last_timestamp": "2026-09-10T03:47:21.6922680Z",
         "latest_job_completion": "2026-09-10T03:47:23Z",
-        "execution_after_window": false,
         "source_sha256": "8434d87c3b566d02abe7d2dab253f3ccd6f93a37d390273cad7cade6d6432503"
       },
       "next_success": {
@@ -124,16 +114,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "91e352f3d4e98887d5a7eb267bf3cf5f820a7ccc",
         "workflow_blob": "d6d0918fd78427d643475a8a3ce064b523577a5f",
         "log_last_timestamp": "2026-09-10T06:11:24.7078372Z",
         "latest_job_completion": "2026-09-10T06:11:27Z",
-        "execution_after_window": false,
         "source_sha256": "26b4f288bd07fc96c60e4dcbfc07755105539c1d2a0e4b86767ddd29f54d1080"
       }
     },
     "per_object_state": [
-      "O1 | W2 | Availability of claude-sonnet-4.6 in the agentic-workflows integration | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Availability of the selected model in the integration | exercised=no | resolution=not_exercised"
     ]
   },
   "S010": {
@@ -150,11 +138,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a0ab0a189c463f9637bfa7d844549ea9d9aa3bda",
         "workflow_blob": "f199d1a73355722389f2b9875d1732238dee56b9",
         "log_last_timestamp": "2026-07-27T07:16:50.0134249Z",
         "latest_job_completion": "2026-07-27T07:16:51Z",
-        "execution_after_window": false,
         "source_sha256": "4f6a6b504b5054f725de98ec603d896944bd76dae2982a780e8fcb860aebfd94"
       },
       "next_success": {
@@ -169,21 +155,18 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "84e356a1893604a792a355b8b874a3c250f6e4de",
         "workflow_blob": "30d11ffa913d83c8b6d258de45ae38aea78b8ab9",
         "log_last_timestamp": "2026-07-27T07:42:56.7555150Z",
         "latest_job_completion": "2026-07-27T07:43:00Z",
-        "execution_after_window": false,
         "source_sha256": "52b462dd4b14e624ac011f219486a270671fda00bf9ec511877f5cb83aa659f8"
       }
     },
     "per_object_state": [
-      "O1 | W2 | AI credit pricing check for MiniMax-M3 in the main agent's AWF instance (the main path removed enableTokenSteering and maxAiCredits) | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Main agent model pricing check | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
-      "source": "RQ3_annotation_materials/S010/workflow.diff",
+      "source": "workflow_diff",
       "sha256": "42b49869e3af47ea0a4821e26d294866eb0082cd6e1c785b79fc0e9ecde9f7f7",
-      "source_type": "Historical workflow version or comparison at the recorded head commit(s)",
       "lines": [
         {
           "lines": "8–10",
@@ -211,11 +194,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "http_404",
-        "head_commit": "ef5b2e1853d209f4bce4c56dce4f2ac77eaf5201",
         "workflow_blob": "",
         "log_last_timestamp": "2026-08-23T22:31:35.3231539Z",
         "latest_job_completion": "2026-08-23T22:31:36Z",
-        "execution_after_window": false,
         "source_sha256": "b7e7893e65870fd4cea8d439a9dd446cbba39c3d45af4e7250d9bfda60002b76"
       },
       "next_success": {
@@ -231,16 +212,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "db994eeb016bc1d417db65bebab482f7aef87867",
         "workflow_blob": "a4bcd05d2ffc0f7db8f45f560984b6814f6c9630",
         "log_last_timestamp": "2026-08-24T02:44:41.7342714Z",
         "latest_job_completion": "2026-08-24T02:44:43Z",
-        "execution_after_window": false,
         "source_sha256": "bce90e4387ec2c7dc24646a41a1a71c04307811acb485de8210702debebbfaff"
       }
     },
     "per_object_state": [
-      "O1 | NEW:workflow_policy_gate | Merge gate for PR #153 | exercised=no | resolution=not_exercised",
+      "O1 | NEW:workflow_policy_gate | Merge policy for the original PR | exercised=no | resolution=not_exercised",
       "O2 | W5 | Permission for GitHub Actions to submit an APPROVE review | exercised=no | resolution=not_exercised"
     ]
   },
@@ -259,11 +238,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a46eab8045130da3c6fd8c52f0129cbdaee91577",
         "workflow_blob": "2def2c2c26ffe5afd12997015d13e333b9694f7a",
         "log_last_timestamp": "2026-09-17T20:49:25.6071634Z",
         "latest_job_completion": "2026-09-17T20:49:27Z",
-        "execution_after_window": false,
         "source_sha256": "3f6916a9659e542bfbe499bbf5e6c1bb0972787f2db1c92ba8e9dfa5b020f120"
       },
       "next_success": {
@@ -279,16 +256,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a46eab8045130da3c6fd8c52f0129cbdaee91577",
         "workflow_blob": "2def2c2c26ffe5afd12997015d13e333b9694f7a",
         "log_last_timestamp": "2026-09-17T20:56:24.9011526Z",
         "latest_job_completion": "2026-09-17T20:56:27Z",
-        "execution_after_window": false,
         "source_sha256": "1857fe196999efeb136e161b87a64479dcac4196927423e74bf442e29c395c74"
       }
     },
     "per_object_state": [
-      "O1 | NEW:artifact_contract_violation | Post-generation validation of default/notes.json | exercised=no | resolution=not_exercised"
+      "O1 | NEW:artifact_contract_violation | Validation of the generated notes file | exercised=no | resolution=not_exercised"
     ]
   },
   "S015": {
@@ -306,11 +281,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "4f091cdde18a53a2be45255523a88a3036c7b7b9",
         "workflow_blob": "fd9e538078c2db7040163b97a9c07a01f48c1978",
         "log_last_timestamp": "2026-07-20T04:24:08.6327793Z",
         "latest_job_completion": "2026-07-20T04:24:10Z",
-        "execution_after_window": false,
         "source_sha256": "d2f9ea2850dd53ce1c56ecb53d2595e7bc54511226e17fd0044d0c97eb684872"
       },
       "next_success": {
@@ -326,11 +299,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "4f091cdde18a53a2be45255523a88a3036c7b7b9",
         "workflow_blob": "fd9e538078c2db7040163b97a9c07a01f48c1978",
         "log_last_timestamp": "2026-07-20T14:53:05.4016164Z",
         "latest_job_completion": "2026-07-20T14:53:07Z",
-        "execution_after_window": false,
         "source_sha256": "3dc3834b800c3d3fac4ee3f88cfde4cff6f405432111591cdc78af0159d26d47"
       }
     },
@@ -338,9 +309,8 @@
       "O1 | NEW:workflow_inference_budget_exhausted | Inference under the 25,000,000 effective-token limit | exercised=yes | resolution=resolved_in_observed_run"
     ],
     "configuration_observations": {
-      "source": "RQ3_annotation_materials/S015/workflow.diff",
+      "source": "workflow_diff",
       "sha256": "6f678294cbde1ab53b22c3a00e9fd494ad6f45bf48234f7d8e9c845f949c6d67",
-      "source_type": "Historical workflow version or comparison at the recorded head commit(s)",
       "lines": [
         {
           "lines": "1",
@@ -364,11 +334,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "6882f7ae246ca12f8c47c8d9759fa2464080ad0a",
         "workflow_blob": "31636345645387e92ad00632730ae63ad42ef252",
         "log_last_timestamp": "2026-09-06T16:26:43.8400660Z",
         "latest_job_completion": "2026-09-06T16:26:47Z",
-        "execution_after_window": false,
         "source_sha256": "3ac40d6af953c6a7a053218d8aa146d3b44ba718f13a52e7219b79af6742d87e"
       },
       "next_success": {
@@ -384,16 +352,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "6882f7ae246ca12f8c47c8d9759fa2464080ad0a",
         "workflow_blob": "31636345645387e92ad00632730ae63ad42ef252",
         "log_last_timestamp": "2026-09-08T08:40:28.0225455Z",
         "latest_job_completion": "2026-09-08T08:40:29Z",
-        "execution_after_window": false,
         "source_sha256": "34266f32e13b62cb41046cca7a24cddecc8fa8f31106f2f5d7657bfae95e25a8"
       }
     },
     "per_object_state": [
-      "O1 | W5 | claude-sonnet-4.6 inference request to api.githubcopilot.com via the local provider proxy on port 10002 (this request only) | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | W5 | Same visible service and model request | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S017": {
@@ -411,11 +377,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "5012c10ab27bc99a53b644b06c7681b1bd5898ff",
         "workflow_blob": "33b80d399ebfb0150992a54f85dd6a2c977eaebf",
         "log_last_timestamp": "2026-08-26T02:35:18.9117400Z",
         "latest_job_completion": "2026-08-26T02:35:20Z",
-        "execution_after_window": false,
         "source_sha256": "856c0ebc2170acc0d434141c4d7283351a1b896216009030d33bc19cf77bfbf1"
       },
       "next_success": {
@@ -431,16 +395,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "3d404a518d1cd3a0def9e2762d7a4b6bb7f0dfed",
         "workflow_blob": "33b80d399ebfb0150992a54f85dd6a2c977eaebf",
         "log_last_timestamp": "2026-08-26T07:58:11.0220018Z",
         "latest_job_completion": "2026-08-26T07:58:12Z",
-        "execution_after_window": false,
         "source_sha256": "3c94189ad91f4cbb9d23168cc9f140eee5de27dbd839328fb875b0a8056a5702"
       }
     },
     "per_object_state": [
-      "O1 | W4 | Availability and launch of /usr/local/bin/copilot inside the chroot | exercised=no | resolution=not_exercised"
+      "O1 | W4 | CLI launch at the original path inside the chroot | exercised=no | resolution=not_exercised"
     ]
   },
   "S018": {
@@ -458,11 +420,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "525265f4d1af1bec37ce72680ec11d50c93d5721",
         "workflow_blob": "46e092a53ea58989ab12728f56f6b08596fa2473",
         "log_last_timestamp": "2026-08-31T08:53:21.4500272Z",
         "latest_job_completion": "2026-08-31T08:53:23Z",
-        "execution_after_window": false,
         "source_sha256": "09453cc3f5e3f6e29aad0ade462d780ee8d7e40a0e79485e5539defea2e04cf1"
       },
       "next_success": {
@@ -478,11 +438,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "525265f4d1af1bec37ce72680ec11d50c93d5721",
         "workflow_blob": "46e092a53ea58989ab12728f56f6b08596fa2473",
         "log_last_timestamp": "2026-08-31T09:14:48.0656101Z",
         "latest_job_completion": "2026-08-31T09:14:51Z",
-        "execution_after_window": false,
         "source_sha256": "599ae4bac0df8ac580ee5f9f3eb37870ca405472106ce98863cdf3d67b21f413"
       }
     },
@@ -505,11 +463,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "3ae69d861a7497248f4dd3e2c039a07370e5b47e",
         "workflow_blob": "32c39acefb6e1ddf4342509c5eb61759a0b6a088",
         "log_last_timestamp": "2026-09-02T18:08:21.4006116Z",
         "latest_job_completion": "2026-09-02T18:08:23Z",
-        "execution_after_window": false,
         "source_sha256": "a2c16b63ad256ffa462993dc49aeda0be0209af6fb684c0f08224d89d9f0697f"
       },
       "next_success": {
@@ -525,16 +481,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "dc8387f4fa07cf00887cb2412d358fb7eb54be63",
         "workflow_blob": "15cdded545b6c8a028ca71be066262c47865b27c",
         "log_last_timestamp": "2026-09-06T09:07:43.4502357Z",
         "latest_job_completion": "2026-09-06T09:07:45Z",
-        "execution_after_window": false,
         "source_sha256": "b126c3b8636f9d87d83761fb18806e7f68141c92fd37cc556527d892d70d910f"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for the presence of COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S020": {
@@ -551,11 +505,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "3fb8a9057283805e0aee9a65f9700cb3aaa4ff57",
         "workflow_blob": "4e4f45ee1c3e0aa032e5398e8e6503dfcb744942",
         "log_last_timestamp": "2026-09-14T13:41:50.7841075Z",
         "latest_job_completion": "2026-09-14T13:41:52Z",
-        "execution_after_window": false,
         "source_sha256": "f6b44804fedce517e4faadc2abae347f65fd10cd611ccb144ca270adb74de32f"
       },
       "next_success": {
@@ -570,16 +522,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "e9339be5ce4dffb970e7a9be9c0836786892dacf",
         "workflow_blob": "04bedc0b8e51b5f1872ba3b69c792746817a59d4",
         "log_last_timestamp": "2026-09-14T17:58:46.7872774Z",
         "latest_job_completion": "2026-09-14T17:58:49Z",
-        "execution_after_window": false,
         "source_sha256": "097678bf21d2943cadb120511a26cc7665d77706876aa5f0d9e79ed1e1074f2f"
       }
     },
     "per_object_state": [
-      "O1 | W2 | Availability of the specified claude-sonnet-4.6 model in the integration | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Availability of the selected model in the integration | exercised=no | resolution=not_exercised"
     ]
   },
   "S022": {
@@ -596,11 +546,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "3c0cdd92d0c9270fd20f38123aef7ee9ddb328be",
         "workflow_blob": "2dea0fec9f494b06487e5c0dfa63e9a91ba20ca8",
         "log_last_timestamp": "2026-08-02T20:28:26.4206282Z",
         "latest_job_completion": "2026-08-02T20:28:30Z",
-        "execution_after_window": false,
         "source_sha256": "d0d168c4536165a79e6cbbc474fbd552e704d990e4d5f906e8d41c4426c25d01"
       },
       "next_success": {
@@ -615,16 +563,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "e8e723d941673e32c0c5e3cc782c07262ad9dc2e",
         "workflow_blob": "79cf0a4e4987983b743a15b91390deb5af993fd4",
         "log_last_timestamp": "2026-08-09T20:18:27.1332944Z",
         "latest_job_completion": "2026-08-09T20:18:29Z",
-        "execution_after_window": false,
         "source_sha256": "7c679e11b1650fc389c4da14099c9b0bf84ea40eb2a556692b519cf1c41dfebe"
       }
     },
     "per_object_state": [
-      "O1 | W4 | Loading merge_awf_model_multipliers.cjs | exercised=no | resolution=not_exercised"
+      "O1 | W4 | Loading the model pricing module | exercised=no | resolution=not_exercised"
     ]
   },
   "S024": {
@@ -642,11 +588,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "27b16380f90e39034f25ff3323737831b5335397",
         "workflow_blob": "680fa4ec79fceb9aa98a7f4f07dad11a80c4dad6",
         "log_last_timestamp": "2026-09-14T20:28:56.9416946Z",
         "latest_job_completion": "2026-09-14T20:28:58Z",
-        "execution_after_window": false,
         "source_sha256": "52bec724d85d26ce2307a9748b6259cd3053370ef1b549c5a12b57b08d31c07a"
       },
       "next_success": {
@@ -662,11 +606,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "b634951d574d8002ffd21a9e71960bc2a5eb09d9",
         "workflow_blob": "680fa4ec79fceb9aa98a7f4f07dad11a80c4dad6",
         "log_last_timestamp": "2026-09-14T20:36:18.3481190Z",
         "latest_job_completion": "2026-09-14T20:36:20Z",
-        "execution_after_window": false,
         "source_sha256": "f7bf203ad37e34986c94f420638eaa523752f88bbe4a2844b1f016ee524c37d5"
       }
     },
@@ -674,9 +616,8 @@
       "O1 | W4 | Availability of the threat-detect command required by conclude_threat_detection | exercised=yes | resolution=resolved_in_observed_run"
     ],
     "configuration_observations": {
-      "source": "RQ3_logs/S024/next_success.workflow.lock.yml",
+      "source": "next_success_workflow",
       "sha256": "3869842aadf8def2f45f5bb64675bca814f1e26331778597d085b465983e711e",
-      "source_type": "Historical workflow version or comparison at the recorded head commit(s)",
       "lines": [
         {
           "lines": "1636–1643",
@@ -697,11 +638,9 @@
         "observed_workflow_conclusion": null,
         "observed_job_conclusions": {},
         "workflow_at_head_status": "http_404",
-        "head_commit": "ea25bf33ee485987cdcbbd5cab0dc21cb1e8faeb",
         "workflow_blob": "",
         "log_last_timestamp": "2026-09-03T09:58:19.4344270Z",
         "latest_job_completion": "",
-        "execution_after_window": false,
         "source_sha256": "b7f6affb262bebda4fd72a016b97687f073503f2c4e08befae7a927cfdf7f327"
       },
       "next_success": {
@@ -710,16 +649,14 @@
         "observed_workflow_conclusion": null,
         "observed_job_conclusions": {},
         "workflow_at_head_status": "http_404",
-        "head_commit": "3bd143c7be056ad7e2cfb6f8d1a810099f43d5e6",
         "workflow_blob": "",
         "log_last_timestamp": "2026-09-03T21:51:02.3640614Z",
         "latest_job_completion": "",
-        "execution_after_window": false,
         "source_sha256": "cb608eac5d90e6c7b0ad7c97a300c052eb38d5771a9d6e9e7f081a47a4a5793b"
       }
     },
     "per_object_state": [
-      "O1 | NEW:artifact_contract_violation | Original validate-upcoming path constraints on the change set | exercised=unknown | resolution=insufficient_evidence"
+      "O1 | NEW:artifact_contract_violation | Original change set path restriction | exercised=unknown | resolution=insufficient_evidence"
     ]
   },
   "S027": {
@@ -737,11 +674,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "0fe3c6ecddde90c3bb4c6a2c7c7ded2801e20324",
         "workflow_blob": "6c9e5c64a8dfe82c0af3690f4e8d6144fb4161bb",
         "log_last_timestamp": "2026-09-03T08:40:00.3425185Z",
         "latest_job_completion": "2026-09-03T08:40:01Z",
-        "execution_after_window": false,
         "source_sha256": "5b0065c2f70be16da8d6ae1706d477f39526f33416474462cdfc5191b1f847d4"
       },
       "next_success": {
@@ -757,16 +692,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "73eaeaddc572761783ada4ef650419d1e8c04b9e",
         "workflow_blob": "6c9e5c64a8dfe82c0af3690f4e8d6144fb4161bb",
         "log_last_timestamp": "2026-09-03T09:36:10.8376014Z",
         "latest_job_completion": "2026-09-03T09:36:12Z",
-        "execution_after_window": false,
         "source_sha256": "a55f94bb4e9537df92b581f766243ab1d2f3df19d4ca9c2b3485c0a732a77532"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for the presence of CODEX_API_KEY or OPENAI_API_KEY | exercised=no | resolution=not_exercised"
+      "O1 | W5 | API key preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S028": {
@@ -784,11 +717,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "475034a7a1d9f60cb984a7f05a7395a8d9214f95",
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-07-21T22:13:46.4959342Z",
         "latest_job_completion": "2026-07-21T22:13:48Z",
-        "execution_after_window": false,
         "source_sha256": "ec61e042abbc78abe42865467f5bdd7a9dc12475d25fb1812cbfe9326521a287"
       },
       "next_success": {
@@ -804,16 +735,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "6133338011fbe6473c8733bed60fe219d3dea02c",
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-07-22T03:44:03.0478345Z",
         "latest_job_completion": "2026-07-22T03:44:05Z",
-        "execution_after_window": false,
         "source_sha256": "ebfcfc2d5a7fee941112d0fb1a003f4795102772a25d340eeb86c00cb8efbff7"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S031": {
@@ -831,11 +760,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "c7a378a4d5127f45b3aa76cae94d76bee2dece4d",
         "workflow_blob": "54cd1bbd373747a56229a935064321420f8a91ef",
         "log_last_timestamp": "2026-07-30T19:55:42.4394803Z",
         "latest_job_completion": "2026-07-30T19:55:46Z",
-        "execution_after_window": false,
         "source_sha256": "3b305ad5e4ff09e154ea1425f5d2824be2348d111945e6bf9ee1452c4175bfd2"
       },
       "next_success": {
@@ -851,21 +778,18 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "e4df87aa6fe00a1af4da4a26e5c53ce48606797e",
         "workflow_blob": "9b5bab53bad315da816c434fa7be77be77f4a6c3",
         "log_last_timestamp": "2026-07-30T20:05:45.4418269Z",
         "latest_job_completion": "2026-07-30T20:05:47Z",
-        "execution_after_window": false,
         "source_sha256": "4bfdd807815a6f5b484e08452e3d6c3d3d05764cc5060252cb9ec34d23c0489f"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Type check for the original classic PAT (the workflow removed this check and switched to github.token) | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Original classic PAT type check | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
-      "source": "RQ3_annotation_materials/S031/workflow.diff",
+      "source": "workflow_diff",
       "sha256": "ad557980f66dbaf721d4a04d6d09928fef2e03155eb657b4459a6b37a00c2cb9",
-      "source_type": "Historical workflow version or comparison at the recorded head commit(s)",
       "lines": [
         {
           "lines": "29–38",
@@ -892,11 +816,9 @@
           "safe_outputs": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "c3dda4a5a21f7093649181d1a7906dec0a084e2b",
         "workflow_blob": "607ba0233a24c64e91a7144215288b2409950d58",
         "log_last_timestamp": "2026-09-16T10:01:44.6956099Z",
         "latest_job_completion": "2026-09-16T10:01:47Z",
-        "execution_after_window": false,
         "source_sha256": "cdc1d06ed04054402b40c845d725abf719c45b067bf21785b645673f6c74c0b2"
       },
       "next_success": {
@@ -911,16 +833,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a46fc56afa5c5a116f2ee9408753129d117d7959",
         "workflow_blob": "695c2fea7ab70d845159e899a6343af6fc5c7324",
         "log_last_timestamp": "2026-09-17T00:40:15.7318075Z",
         "latest_job_completion": "2026-09-17T00:40:19Z",
-        "execution_after_window": false,
         "source_sha256": "1d19e6e51a00e2d05b4c7a31ec86762ee8643356237e9a0ab03768958d34d2a3"
       }
     },
     "per_object_state": [
-      "O1 | W2 | Service availability of claude-sonnet-4.6 | exercised=no | resolution=not_exercised"
+      "O1 | W2 | Availability of the selected model | exercised=no | resolution=not_exercised"
     ]
   },
   "S034": {
@@ -938,11 +858,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "e68f652dcbb8892b7faddce88cb1df638b081082",
         "workflow_blob": "de441f46c67ffebee1d5093789fb270d4bb246a7",
         "log_last_timestamp": "2026-08-03T13:59:12.8593133Z",
         "latest_job_completion": "2026-08-03T13:59:16Z",
-        "execution_after_window": false,
         "source_sha256": "fe3ef2afd8dd9dafabdad30928b9817750bb385e544c205e2981d1697523de48"
       },
       "next_success": {
@@ -958,25 +876,22 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "bcecbe37c2dd89f30e07a8a8e18d45e5a8dd5862",
         "workflow_blob": "2e00a977d4648271d3df6dc385e99087081eb052",
         "log_last_timestamp": "2026-08-04T13:24:02.6369390Z",
         "latest_job_completion": "2026-08-04T13:24:04Z",
-        "execution_after_window": false,
         "source_sha256": "ff19903314f5a440c455299380ad2bf1969254b84d141a8c73a77794b1048934"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Original provider token preflight | exercised=no | resolution=not_exercised"
     ],
     "configuration_observations": {
-      "source": "RQ3_annotation_materials/S034/workflow.diff",
+      "source": "workflow_diff",
       "sha256": "b4314bba4eaf54ea54978c81192ae31345e37d2d9e2e06ae81dc9a2b5d42760d",
-      "source_type": "Historical workflow version or comparison at the recorded head commit(s)",
       "lines": [
         {
           "lines": "260–267",
-          "observation": "The step validating COPILOT_GITHUB_TOKEN is removed and an OAuth-token check is present in the changed workflow."
+          "observation": "The step validating the provider token is removed and an OAuth-token check is present in the changed workflow."
         },
         {
           "lines": "530–533",
@@ -984,7 +899,7 @@
         },
         {
           "lines": "1000–1007",
-          "observation": "COPILOT_GITHUB_TOKEN is supplied from the github.token context on the changed path."
+          "observation": "The provider token is supplied from the github.token context on the changed path."
         }
       ]
     }
@@ -1003,11 +918,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "1f919e67910b30e33be98e7056626f634739e16f",
         "workflow_blob": "b9b4fad10583a680b482af097f2bd87c283df59c",
         "log_last_timestamp": "2026-09-15T17:54:15.4412147Z",
         "latest_job_completion": "2026-09-15T17:54:17Z",
-        "execution_after_window": false,
         "source_sha256": "ca9e3e2cf2038226f53929c44ca415641522b17c07c70ba5a6d74ec7138b9a12"
       },
       "next_success": {
@@ -1022,16 +935,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "ac7461576007e6abe4b0338222380ac3d49bec48",
         "workflow_blob": "8bad9996d53b6e503a09cd15b568b778122e3648",
         "log_last_timestamp": "2026-09-16T17:58:54.4452362Z",
         "latest_job_completion": "2026-09-16T17:58:57Z",
-        "execution_after_window": false,
         "source_sha256": "58c569702570ef68282ed767c35c5ddc6f5b37a16b4e171a612ce9a24b5d5a40"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Original provider token preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S037": {
@@ -1047,11 +958,9 @@
           "agent": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "9e6cfb2036d10742b82cc58027233d44b31b82c0",
         "workflow_blob": "86af74cdc0fcb3772af570c754ed268c43bcaf58",
         "log_last_timestamp": "2026-10-03T09:35:29.8324982Z",
         "latest_job_completion": "2026-10-03T09:35:30Z",
-        "execution_after_window": true,
         "source_sha256": "90f9f6ca1939cd056c7fc48f81e5e8bb8a36b93bd79b9a8399d3f5855f6e4a4a"
       },
       "next_success": {
@@ -1065,16 +974,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "3adb638a2fe3bf7a4af6b9648f0902e5620e7e15",
         "workflow_blob": "86af74cdc0fcb3772af570c754ed268c43bcaf58",
         "log_last_timestamp": "2026-10-03T10:26:11.4662951Z",
         "latest_job_completion": "2026-10-03T10:26:13Z",
-        "execution_after_window": true,
         "source_sha256": "3ebcc60e06300ad77ac0db14045d334bbe785aa7f3ab066d6ffb753083179d3c"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for CODEX_API_KEY or OPENAI_API_KEY | exercised=no | resolution=not_exercised"
+      "O1 | W5 | API key preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S039": {
@@ -1090,11 +997,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "a827e90194a0d406d81c5df7a8a6ced78f7ca732",
         "workflow_blob": "74853ea3c094717ca608bd29a505a645a76c1094",
         "log_last_timestamp": "2026-08-23T15:32:59.1671071Z",
         "latest_job_completion": "2026-08-23T15:33:00Z",
-        "execution_after_window": false,
         "source_sha256": "9f74bfdb4e2536134e920dfc11f755720db889a3851675546ea790ae3dd81e13"
       },
       "next_success": {
@@ -1108,16 +1013,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "1a2aadb691ac2c757632fabc87697e30c1431e67",
         "workflow_blob": "74853ea3c094717ca608bd29a505a645a76c1094",
         "log_last_timestamp": "2026-09-08T00:40:23.0833914Z",
         "latest_job_completion": "2026-09-08T00:40:25Z",
-        "execution_after_window": false,
         "source_sha256": "f544f20a08bce795e0452180fba747843c91c7e6bcc26d26656563af553fe086"
       }
     },
     "per_object_state": [
-      "O1 | NEW:model_service_rate_limit | Request for deepseek-v4-flash:0731 through the same visible llm-share.duotify.com/v1 gateway (gateway response only, upstream account quota unknown) | exercised=yes | resolution=resolved_in_observed_run"
+      "O1 | NEW:model_service_rate_limit | Same visible gateway and model request (upstream quota unknown) | exercised=yes | resolution=resolved_in_observed_run"
     ]
   },
   "S041": {
@@ -1135,11 +1038,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "00646f4403087436d54bc799cf7bfaa60d04de81",
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-08-24T01:48:29.9050075Z",
         "latest_job_completion": "2026-08-24T01:48:32Z",
-        "execution_after_window": false,
         "source_sha256": "8e366489e6306ae5512aa8b79a1a589ff2b6ccc2d000cf5fe5e0ba8b19afc1b4"
       },
       "next_success": {
@@ -1155,16 +1056,14 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "00646f4403087436d54bc799cf7bfaa60d04de81",
         "workflow_blob": "372c8f284920bdd8229feef9fb751849fdeb477f",
         "log_last_timestamp": "2026-08-24T07:12:21.6882208Z",
         "latest_job_completion": "2026-08-24T07:12:24Z",
-        "execution_after_window": false,
         "source_sha256": "458e29e81f0577df8b60c34fb7a26a314a340b586309b8e238090e9e2d028b2d"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for COPILOT_GITHUB_TOKEN | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Provider token preflight | exercised=no | resolution=not_exercised"
     ]
   },
   "S042": {
@@ -1181,11 +1080,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "5d1844a967fd56993069078aac7208f8410790c3",
         "workflow_blob": "040907e9ccb48d4e78171364ef07cfc1143363ac",
         "log_last_timestamp": "2026-08-14T13:43:48.4798429Z",
         "latest_job_completion": "2026-08-14T13:43:50Z",
-        "execution_after_window": false,
         "source_sha256": "e0f6f5522a9c4f0b115d0e05c066bb0a3e8153a5a3e6f539781e0a3c2df614b2"
       },
       "next_success": {
@@ -1200,16 +1097,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "26df56876d1961b35d157b78d720a505692e76e5",
         "workflow_blob": "44de79dbd534753e29f073f0b558f53244b5da88",
         "log_last_timestamp": "2026-08-14T14:06:27.3267488Z",
         "latest_job_completion": "2026-08-14T14:06:28Z",
-        "execution_after_window": false,
         "source_sha256": "4244cfc1109e5aebdbb153dbd9dfe597d3b2942beaf82cda2e9896994f53d9eb"
       }
     },
     "per_object_state": [
-      "O1 | NEW:workflow_policy_gate | Safety restriction on fork execution in checkout_pr_branch.cjs | exercised=no | resolution=not_exercised"
+      "O1 | NEW:workflow_policy_gate | Original fork checkout policy | exercised=no | resolution=not_exercised"
     ]
   },
   "S044": {
@@ -1226,11 +1121,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "ebc22fcba23042bec7899c4c1f81346a290a6c1a",
         "workflow_blob": "e9beffc37b62a18fb8d6a60bdff18d49ed97e398",
         "log_last_timestamp": "2026-07-24T09:10:08.1000980Z",
         "latest_job_completion": "2026-07-24T09:10:10Z",
-        "execution_after_window": false,
         "source_sha256": "8006e3aa4d6aac70f52a52390c7c1483e32f308ff242cd5fb899045b1a43bcea"
       },
       "next_success": {
@@ -1245,16 +1138,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "ebc22fcba23042bec7899c4c1f81346a290a6c1a",
         "workflow_blob": "e9beffc37b62a18fb8d6a60bdff18d49ed97e398",
         "log_last_timestamp": "2026-07-27T09:27:07.8340184Z",
         "latest_job_completion": "2026-07-27T09:27:09Z",
-        "execution_after_window": false,
         "source_sha256": "7c5a1eafcede5ad9a67814056ee240179a6e6d3a163767952467299434cbb045"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Permission for GitHub Actions to create a PR (the later run produced a no-op) | exercised=no | resolution=not_exercised",
+      "O1 | W5 | Permission to create a PR | exercised=no | resolution=not_exercised",
       "O2 | W2/CANDIDATE:repository_feature_disabled | Issue creation in the same repository (POST /issues returned HTTP 410 again when the conclusion job tried to report the no-op) | exercised=yes | resolution=persists"
     ]
   },
@@ -1271,11 +1162,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "e53395eac55c939fee47bc2fc214a503eb7c320e",
         "workflow_blob": "e19381f7cf5fd86f3b6c0f53e6c7718e6ff922d7",
         "log_last_timestamp": "2026-07-26T09:35:51.1388472Z",
         "latest_job_completion": "2026-07-26T09:35:54Z",
-        "execution_after_window": false,
         "source_sha256": "9bcdb8b1c43a8926a474c2346d5a7b85441b846cb66502fd8cc35d1c8f892fdb"
       },
       "next_success": {
@@ -1289,11 +1178,9 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "058ded021c4256fa0f37b40dfe0e610e199aa868",
         "workflow_blob": "917757a998fa2f65942143513a2e3b19b6839dd5",
         "log_last_timestamp": "2026-08-02T09:35:04.0735105Z",
         "latest_job_completion": "2026-08-02T09:35:05Z",
-        "execution_after_window": false,
         "source_sha256": "90a6fb42c4b94f284d6a6ee7ce4e58f828595259f201b8ccb222fb2b9b2f4f96"
       }
     },
@@ -1315,11 +1202,9 @@
           "conclusion": "skipped"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "251f416b6d3aa12837b10536e6f9bdd67f482ff7",
         "workflow_blob": "ec26cb091c23250544fc3d41be01b94df0d2cbf5",
         "log_last_timestamp": "2026-08-09T21:04:36.9359531Z",
         "latest_job_completion": "2026-08-09T21:04:39Z",
-        "execution_after_window": false,
         "source_sha256": "d96bb8953fa4b93074337841c14b9b82f9f9c71ba1c2b1dea59a2115bf8c81a5"
       },
       "next_success": {
@@ -1334,16 +1219,14 @@
           "conclusion": "success"
         },
         "workflow_at_head_status": "ok",
-        "head_commit": "ab7544d03d4c49fdd07f5958e1888ad39c4118e2",
         "workflow_blob": "9055435bd7dd53a42a74f18f08bd3ec168154727",
         "log_last_timestamp": "2026-08-10T21:30:41.3221156Z",
         "latest_job_completion": "2026-08-10T21:30:43Z",
-        "execution_after_window": false,
         "source_sha256": "fac23419368298badfae5251b649b8ef50c87e883929bf49fdc71dffd42fc80b"
       }
     },
     "per_object_state": [
-      "O1 | W5 | Preflight check for the original COPILOT_GITHUB_TOKEN secret | exercised=no | resolution=not_exercised"
+      "O1 | W5 | Original provider token preflight | exercised=no | resolution=not_exercised"
     ]
   }
 }

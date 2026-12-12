@@ -1,4 +1,4 @@
-"""Regenerate the numerical figures and the accepted article diagrams."""
+"""Regenerate the numerical figures and the study diagrams."""
 
 import json
 import shutil

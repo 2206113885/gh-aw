@@ -214,7 +214,14 @@ def summarize_rq3(choices, coded, endings, auxiliary):
         r["modes"]=labels(r["final_ending_path_codes"])
         r["state"]=r["final_failure_resolution"]
         r["agent"]=r["final_agent_execution"]
-        r["outside_window"] = any(r[f"{side}_execution_evidence_after_window"]=="True" for side in ("last_failure","next_success"))
+        r["outside_window"] = False
+        for side in ("last_failure", "next_success"):
+            role = auxiliary[i]["roles"][side]
+            times = [role[k] for k in ("log_last_timestamp", "latest_job_completion") if role[k]]
+            outside = any(datetime.fromisoformat(t) > datetime.fromisoformat(END) for t in times)
+            if str(outside) != r[f"{side}_execution_evidence_after_window"]:
+                raise ValueError(f"Execution-window status differs for {i} {side}")
+            r["outside_window"] |= outside
     def summarize(subset):
         a=Counter(("same_cause" if r["relation"]=="same_cause" else "other_relations",r["state"]) for r in subset)
         b=Counter((r["agent"],r["state"]) for r in subset)
@@ -229,11 +236,6 @@ def summarize_rq3(choices, coded, endings, auxiliary):
     activation=[r for r in endings if r["late_activation_w5"]]
     local=[r for r in endings if "M4" in r["modes"]]
     records_by_role=[r for case in auxiliary.values() for r in case["roles"].values()]
-    for case, record in auxiliary.items():
-        for name, role in record["roles"].items():
-            ends = [datetime.fromisoformat(role[k]) for k in ("log_last_timestamp","latest_job_completion") if role[k]]
-            if any(time > datetime.fromisoformat(END) for time in ends) != role["execution_after_window"]:
-                raise ValueError(f"Execution-window status differs for {case} {name}")
     return summarize(endings)|dict(
         both_rq_identity_rows=len(endings), strata=Counter(r["stratum"] for r in endings),
         boundary=Counter(r["boundary"] for r in endings),

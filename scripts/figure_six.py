@@ -18,22 +18,12 @@ COL = {
 # is inferred: S044's local error is in Conclusion, not the Agent Job.
 CASES = [
     dict(id="S044", panel="a", workflow="Documentation Sync", run="30253409242/1",
-         original=[("PR create (403)", "not retested", "untested"),
-                   ("Issue create (410)", "persists", "error")],
-         local=["Conclusion", "POST /issues", "HTTP 410"],
-         boundary=["Issue error", "recorded as", "warning"],
          trace_local=["POST /issues", "HTTP 410", "after Agent noop"],
          trace_boundary=["Issue warning", "recorded"], job="Conclusion"),
     dict(id="S031", panel="b", workflow="Devin remediate", run="30577251349/1",
-         original=[("Classic PAT precheck", "not retested", "untested")],
-         local=["Model stream", "missing finish_reason", "process exit 1"],
-         boundary=["existing noop", "accepted by harness", "harness exit 0"],
-         trace_local=["model stream", "missing finish_reason", "process exit 1"],
+         trace_local=["model stream", "missing", "finish_reason", "process exit 1"],
          trace_boundary=["Harness accepts", "existing noop", "exit 0"], job="Agent"),
     dict(id="S016", panel="c", workflow="Repo Assist", run="34151287423/2",
-         original=[("Model-service request", "passes on re-execution", "passed")],
-         local=["GitHub MCP", "repository read", "HTTP 401"],
-         boundary=["report_incomplete", "accepted", "process exit 0"],
          trace_local=["GitHub MCP", "repository reads", "HTTP 401"],
          trace_boundary=["report_incomplete", "accepted", "process exit 0"], job="Agent"),
 ]
@@ -66,11 +56,6 @@ class SVG:
         self.add(f'<text x="{x:.2f}" y="{y:.2f}" font-family="{family}" font-size="{size:.2f}" '
                  f'font-weight="{weight}" fill="{color or COL["ink"]}" text-anchor="{anchor}" '
                  f'xml:space="preserve">{html.escape(s)}</text>')
-    def h_arrow(self, x1, x2, y, color=None, sw=.85):
-        c = color or COL["gray"]
-        self.line(x1,y,x2-3,y,c,sw)
-        self.add(f'<path d="M {x2-3:.2f},{y-2.1:.2f} L {x2:.2f},{y:.2f} L {x2-3:.2f},{y+2.1:.2f}" '
-                 f'fill="none" stroke="{c}" stroke-width="{sw:.2f}" stroke-linecap="round" stroke-linejoin="round"/>')
     def v_arrow(self, x, y1, y2, color=None, sw=.85):
         c = color or COL["gray"]
         self.line(x,y1,x,y2-3,c,sw)
@@ -94,8 +79,8 @@ class SVG:
         return '\n'.join(self.parts + ['</svg>']) + '\n'
 
 
-def candidate_b() -> SVG:
-    s=SVG(340, "Figure 5 candidate B: nested execution traces")
+def execution_traces() -> SVG:
+    s=SVG(340, "Figure 6. Error propagation in three workflow runs")
     xs=[7,128,249]
     pw=114.5
     s.layer("background", "01 Three case panels and runtime containers")
@@ -153,7 +138,6 @@ def candidate_b() -> SVG:
         s.rect(x+18,163,2.5,53,COL["orange"])
         vals=c["trace_local"]
         if c["id"]=="S031":
-            vals=["model stream", "missing", "finish_reason", "process exit 1"]
             positions=(174,185,196,208)
         else:
             positions=(179,193,207)
@@ -203,5 +187,5 @@ def render(root, output):
                 job["observed_job_conclusions"].get(panel["job"].lower())!="success"):
             raise ValueError(f"Figure 6 panel differs from frozen case {case}")
     path=output/"RQ3_error_propagation.svg"
-    path.write_text(candidate_b().finish(),encoding="utf-8")
+    path.write_text(execution_traces().finish(),encoding="utf-8")
     return path

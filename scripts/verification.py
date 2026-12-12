@@ -81,7 +81,7 @@ def verify(root, statistics, out):
     percentage("RQ1 window-truncated share of streak failures",truncated["failed_runs"],rq1["cwf_failed_runs"],78.67)
     fields("RQ1 equal-workflow sensitivity",rq1["one_per_workflow"],dict(segments=5355,median_length=12,median_span_seconds=1811999))
     # Hash compares every input point for Figure 3 against the original CSV.
-    expected=json.loads((root/"data/provenance.json").read_text())["frozen_rq2_rq3_sha256"]["RQ1_segments.csv"]
+    expected=json.loads((root/"data/provenance.json").read_text())["original_sha256"]["rq1_segments"]
     check("Figure 3 full series SHA-256",hashlib.sha256((out/"RQ1_segments.csv").read_bytes()).hexdigest(),expected)
 
     fields("RQ2 sample",rq2,dict(samples=100,runs=200,unique_repositories=99))
@@ -166,10 +166,10 @@ def verify_case_index(root, raw=None):
         if expected-actual or (case!="S034" and expected!=actual):
             raise ValueError(f"{case} documentation disagrees with frozen run and attempt identity")
         for run,attempt,member in rows:
-            entry=archived[repo,run,attempt]
-            if member!=entry["member"] or f"/blob/{REVISION}/{entry['tar']}" not in body:
+            entry = archived[repo,run,attempt]
+            if member != f"{run}/attempt-{attempt}.zip" or f"/blob/{REVISION}/logs/{repo}.tar" not in body:
                 raise ValueError(f"{case} archive or ZIP coordinate mismatch")
-            indexed[case][run,attempt]=entry
+            indexed[case][run,attempt] = dict(member=member, sha256=entry["sha256"])
     if raw is not None:
         total=0
         for case,entries in indexed.items():
