@@ -17,8 +17,8 @@ S015,last_failure,4_agent.txt,"2278,2287"
 S015,next_success,4_agent.txt,"1795,2179–2188"
 S015,next_success,0_conclusion.txt,"266–267,287–300"
 S016,last_failure,4_agent.txt,"4885–4886,4760,4833–4839,4877–4886,8134–8138"
-S016,next_success,4_agent.txt,"4880,4941–4942,4889–4900,4917–4918,4760,4833–4839,4877–4880,4940–4944,8606–8610"
-S016,next_success,0_conclusion.txt,1369
+S016,next_success,4_agent.txt,"4880,4941–4942,4889–4900,4917–4918,4760,4833–4839,4877–4880,4883–4939,4940–4944,8606–8610"
+S016,next_success,0_conclusion.txt,"1369,1394–1395"
 S017,last_failure,3_agent.txt,1070–1071
 S017,next_success,3_agent.txt,"1201,1208,1262–1263"
 S018,last_failure,6_pre_activation.txt,"118–122,136"

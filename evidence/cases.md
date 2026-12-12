@@ -226,12 +226,14 @@ The model request passes at the same observable service route and model. Separat
 - Run `34045314081` / attempt 1, `4_agent.txt` L4833–4839: Original visible client configuration and model.
 - Run `34045314081` / attempt 1, `4_agent.txt` L4877–4886: Original model authentication fails with HTTP 401.
 - Run `34151287423` / attempt 2, `4_agent.txt` L4833–4839: Subsequent visible client configuration and model.
-- Run `34151287423` / attempt 2, `4_agent.txt` L4877–4880: Subsequent model call proceeds at the visible endpoint.
+- Run `34151287423` / attempt 2, `4_agent.txt` L4877–4880: The harness starts the Copilot child process.
+- Run `34151287423` / attempt 2, `4_agent.txt` L4883–4939: The agent invokes tools and explains why triage could not proceed. The log records input and output token counts.
 - Run `34151287423` / attempt 2, `4_agent.txt` L4889–4900: Separate GitHub MCP reads fail with HTTP 401.
 - Run `34151287423` / attempt 2, `4_agent.txt` L4917–4918: Agent emits an incomplete work report.
 - Run `34151287423` / attempt 2, `4_agent.txt` L4940–4944: Main agent exits normally.
 - Run `34151287423` / attempt 2, `1_safe_outputs.txt` L1287–1296: Safe Outputs accepts the incomplete work report.
-- Run `34151287423` / attempt 2, `0_conclusion.txt` L1369: Conclusion records incomplete work.
+- Run `34151287423` / attempt 2, `0_conclusion.txt` L1369: The Conclusion Job records `Agent conclusion: success`.
+- Run `34151287423` / attempt 2, `0_conclusion.txt` L1394–1395: The Conclusion Job records one `report_incomplete` signal and the reason for the incomplete work.
 - The model comparison is scoped to the visible client-to-service route and model. The underlying credentials and upstream back end are unresolved.
 - Run `34045314081` / attempt 1, `4_agent.txt` L8134–8138: Earlier service endpoint.
 - Run `34151287423` / attempt 2, `4_agent.txt` L8606–8610: Subsequent service endpoint.
