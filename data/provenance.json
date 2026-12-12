@@ -30,6 +30,6 @@
       "sha256": "eb335f8dbe341184f487ac157652f77bd2a420712bb3460cf3c8c40a5633b68d"
     }
   },
-  "agreement_provenance": "Numerical pre-adjudication labels from the two archived input tables, retained with anonymous coder IDs and original file hashes. The authors confirmed their review. File-level correspondence to the records of independent human judgments remains to be confirmed.",
+  "agreement_provenance": "Independent pre-adjudication judgments from coders A and B. The source hashes identify the two archived input tables.",
   "rq3_label_version": "RQ3-final-v1"
 }

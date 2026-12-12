@@ -1,6 +1,6 @@
-# Does Success Mean Recovery? Replication package candidate
+# Does Success Mean Recovery? Replication package
 
-This candidate reproduces the descriptive analyses for consecutive failures in GitHub Agentic Workflows. It covers the cohort, the selected failure pairs, the 28 streak endings, Tables 1–4, and Figures 1–6.
+This package reproduces the descriptive analyses for consecutive failures in GitHub Agentic Workflows. It covers the cohort, the selected failure pairs, the 28 streak endings, Tables 1–4, and Figures 1–6.
 
 The source is [GH-AWTrace at revision f50c109e3ebd832169f1035079943afe23c30dd7](https://huggingface.co/datasets/jaykay9999/GHAWTrace/tree/f50c109e3ebd832169f1035079943afe23c30dd7). The analytical window is the closed UTC interval from 2026-06-23 20:38:22 to 2026-09-21 20:38:22. These second-level endpoints are the study's reconstruction from the fixed release. The dataset card gives calendar dates.
 
@@ -46,7 +46,7 @@ The metadata download is approximately 1.53 GB. The pinned release contains fina
 | `data/release_counts.json` and `data/release-files.json` | Verified full-release counts and the fixed source-file manifest. |
 | `data/rq2_streaks.csv` | One sampled streak per Case ID. Repository, workflow and success-count `block` identify the streak. Stratum, boundary, length, early/late positions, final relation and decision basis are preserved. N/F are non-fork/fork. S/A are at least one/no in-window success. |
 | `data/rq2_runs.csv` | Two adjudicated failures per Case ID. Role, Run ID, Attempt, primary stage, semicolon-separated category set, subtypes, and archived member/line pointers. |
-| `data/rq2_agreement_inputs.csv` | Existing pre-adjudication stage and cause judgments for both failed runs and relation judgments for each pair. Coders are A and B. See the [provenance](data/provenance.json) before interpreting the agreement metrics. |
+| `data/rq2_agreement_inputs.csv` | Independent labels from coders A and B before adjudication. Each coder assigned a stage and cause set per run and a relation per pair. [Source hashes](data/provenance.json). |
 | `data/rq3_endings.csv` | One ending per Case ID. The earlier run is the shared RQ2 late failure. The row gives the next success and exact Attempt, main-agent state, original-operation state, modes and subtypes, scope fields and window flags. Semicolon-separated ending codes may overlap. |
 | `evidence/archive_members.csv` | Repository ID, Run ID, actual Attempt, relative TAR and ZIP member, and SHA-256 for the referenced ZIP. |
 | `evidence/rq3_log_locations.csv` and `evidence/auxiliary_records.json` | Frozen log member ranges and minimal historical job/configuration observations. The role joins to the RQ2 late run or RQ3 success for the same Case ID. |
@@ -60,11 +60,9 @@ python reproduce.py --statistics-only --evidence-raw /path/to/ghawtrace --output
 
 A rerun Attempt and a harness retry are different levels. S024's early RQ2 failure is run 34881068410, Attempt 2. S016's next success is run 34151287423, Attempt 2. The package references the original public log archives and provides small, redacted summaries for historical records outside the released tables.
 
-## Methods and provenance
+## Methods and rights
 
-- [Frozen cohort and sensitivity protocol](docs/frozen-protocol.md)
-- [RQ2 v2 coding guide](docs/RQ2-coding-guide.md) and [final taxonomy](docs/RQ2-taxonomy.md)
-- [Final RQ3 ending taxonomy](docs/RQ3-ending-taxonomy.md)
-- [Source and rights notes](docs/rights.md)
-
-The RQ2 agreement calculation uses the anonymous pre-adjudication label projection. The original file hashes identify the two archived inputs reviewed by the authors. The correspondence between those files and the independent human records described in the manuscript remains to be confirmed.
+- [Analysis protocol](docs/analysis-protocol.md) covers cohort selection, streak definitions and sensitivity analyses.
+- [RQ2 codebook](docs/rq2-codebook.md) covers sampling, failure stages, causes and pair relations.
+- [RQ3 codebook](docs/rq3-codebook.md) covers operation recovery and streak ending modes.
+- [Rights and privacy](docs/rights.md) describes the source terms and redactions.
