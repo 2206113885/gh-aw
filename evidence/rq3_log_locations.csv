@@ -31,7 +31,7 @@ S022,last_failure,3_agent.txt,"1102,1164"
 S022,next_success,3_agent.txt,"1177,1255–1256,1011–1012"
 S024,last_failure,2_detection.txt,"420–425,307–310"
 S024,next_success,3_agent.txt,"1719,1798–1799"
-S024,next_success,2_detection.txt,"526–531,1061–1073"
+S024,next_success,2_detection.txt,"526–532,860–873,899–900,1061–1073"
 S025,last_failure,3_agent.txt,8327–8328
 S025,next_success,3_agent.txt,"4156,4326–4327,8321–8323,8484,4291–4293"
 S027,last_failure,4_activation.txt,277–278

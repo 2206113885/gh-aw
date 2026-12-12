@@ -188,15 +188,17 @@ The last failure cannot find threat-detect. The next success installs and runs i
 
 - Run `34892250438` / attempt 1, `2_detection.txt` L307–310: Original no-input branch.
 - Run `34892250438` / attempt 1, `2_detection.txt` L424–425: The required program is absent from PATH.
-- Run `34893197666` / attempt 1, `2_detection.txt` L526–531: The required program is installed or located.
-- Run `34893197666` / attempt 1, `2_detection.txt` L1061–1073: Inspection input is present and the detection result is parsed.
+- Run `34893197666` / attempt 1, `2_detection.txt` L526–532: The workflow verifies the checksum and installs `threat-detect` v0.5.1.
+- Run `34893197666` / attempt 1, `2_detection.txt` L860–873: `threat-detect` starts, reads the agent output and prompt files, and begins inspection.
+- Run `34893197666` / attempt 1, `2_detection.txt` L899–900: `threat-detect` records the outcome and writes the full result.
+- Run `34893197666` / attempt 1, `2_detection.txt` L1061–1073: The result parser reads the structured result successfully.
 - The detection workflow has separate branches for available and missing input.
 
 ## S031
 
 Archive [`logs/1317506241.tar`](https://huggingface.co/datasets/jaykay9999/GHAWTrace/blob/f50c109e3ebd832169f1035079943afe23c30dd7/logs/1317506241.tar)
 
-The changed authentication path bypasses the old token precheck. The model process exits with code 1 after a missing finish_reason. The harness accepts an existing no-op and exits with code 0.
+The changed authentication path bypasses the old token precheck. The Copilot child process exits with code 1 after the model response stream omits `finish_reason`. The harness accepts the previously written `noop`, stops retrying, and exits with code 0.
 
 | Run ID | Attempt | Role | ZIP member |
 | --- | ---: | --- | --- |
@@ -205,7 +207,8 @@ The changed authentication path bypasses the old token precheck. The model proce
 | `30577251349` | 1 | Next success | `30577251349/attempt-1.zip` |
 
 - Run `30576840427` / attempt 1, `5_activation.txt` L255–258: Classic PAT is rejected at the original precheck.
-- Run `30577251349` / attempt 1, `4_agent.txt` L1246–1261: Missing finish_reason, process exit 1, accepted no-op, and harness exit 0.
+- Run `30577251349` / attempt 1, `4_agent.txt` L1231–1232: Safe Outputs MCP acknowledges the `noop` before the Copilot child process exits.
+- Run `30577251349` / attempt 1, `4_agent.txt` L1246–1261: The stream lacks `finish_reason`. The Copilot child process exits with code 1. The harness finds the existing `noop`, skips further retries, and exits with code 0.
 - The workflow removed the old precheck and changed the token source.
 
 ## S016
